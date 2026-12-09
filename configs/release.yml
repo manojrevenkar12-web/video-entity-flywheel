@@ -1,0 +1,12 @@
+# Model release: what a new student must not regress on (scored on the rater-labelled golden pool), and how its
+# rollout is checked. Tuned on dev, then frozen.
+link_threshold: 0.5
+gate:
+  max_f1_drop: 0.01
+  max_kids_recall_drop: 0.02
+  max_mature_as_kids_rise: 5000      # per million videos (3 more of the 600 golden videos)
+  max_slice_drop: 0.03               # audience accuracy per language
+shadow: {max_disagreement: 0.25}     # share of the day's videos where candidate and serving model pick different entities or audience
+canary:
+  traffic_share: 0.15
+  max_disagreement_rise: 0.10        # canary disagreement may exceed the shadow measurement by at most this

@@ -1,0 +1,19 @@
+# Thirty days of production on each split. The teacher labels the student's uncertain videos, the golden canary and
+# a random audit sample (the silver set the next student learns from). Incidents are injected on fixed days.
+days: 30
+videos_per_day: 400
+audit_share: 0.15
+retrain_days: [15, 27]
+incidents:
+  - {name: teacher_rollout_fr, days: [6, 7, 8], kind: teacher_version, value: v2_fr_regression,
+     what: "A new teacher model version is much worse in French"}
+  - {name: captions_outage, days: [11, 12], kind: transcripts_missing, value: 0.8,
+     what: "An upstream bug drops auto captions for most uploads"}
+  - {name: new_releases, days: [17, 18, 19], kind: emerging_rate, value: 0.35,
+     what: "New games and shows whose names contain known names flood uploads"}
+  - {name: prompt_edit, days: [22, 23, 24], kind: teacher_version, value: v1_suitability_prompt,
+     what: "A prompt edit makes the teacher call mature videos general"}
+# a candidate student with a training bug, offered for deployment on the second retrain day
+bad_candidate: {day: 27, label_noise: 0.35, what: "A training-data join bug shuffles a third of the audience labels"}
+# the serving build released with student-v3 tokenizes differently from training (training/serving skew)
+serving_skew_version: student-v3

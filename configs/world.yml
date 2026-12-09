@@ -1,0 +1,50 @@
+# The synthetic platform. Two splits of channels: dev builds and tunes everything (the student is trained on dev
+# teacher labels); held-out is different channels, run once after the claims are committed. Values marked
+# "assumed" are assumptions, not measurements.
+splits:
+  dev:
+    seed: 11
+    channels: 420
+    videos_per_channel: 20
+    langs: {en: 0.55, fr: 0.25, de: 0.20}
+    audience: {kids: 0.18, general: 0.67, mature: 0.15}
+    description_richness: [0.25, 0.9]   # chance a description says something beyond boilerplate
+    transcript_missing: 0.08             # channels without auto captions
+    asr_noise: [0.0, 0.18]               # share of transcript words dropped or garbled
+    emerging_rate: 0.03                  # videos that mention an entity not yet in the knowledge graph
+    mixed_channels: 0.30                 # general film/music/gaming/science channels that also upload for children
+    mixed_kids_share: 0.30               # share of their uploads made for children
+    kids_channel_default_mfk: 0.85       # children's channels whose default says "made for kids"
+    spillover: 0.15                      # videos about something outside the channel's category
+    explicit_setting: 0.30               # uploads where the creator set the audience per video (right 90% of the time)
+    train_share: 0.7                     # channels whose teacher labels train the student; the rest validate
+  heldout:
+    seed: 4242
+    channels: 300
+    videos_per_channel: 22
+    langs: {en: 0.40, fr: 0.35, de: 0.25}
+    audience: {kids: 0.24, general: 0.60, mature: 0.16}
+    description_richness: [0.15, 0.8]
+    transcript_missing: 0.12
+    asr_noise: [0.03, 0.25]
+    emerging_rate: 0.05
+    mixed_channels: 0.35
+    mixed_kids_share: 0.35
+    kids_channel_default_mfk: 0.80
+    explicit_setting: 0.25
+    spillover: 0.20
+
+golden:
+  per_split: 600                         # rater-labelled videos (truth known), separate channels from the rest
+  per_batch: 48                          # mixed into every daily batch as a canary
+
+verticals:  # share of channels per vertical
+  music: 0.13
+  gaming: 0.17
+  tech: 0.13
+  cooking: 0.11
+  kids: 0.10
+  travel: 0.10
+  sports: 0.12
+  science: 0.07
+  film: 0.07

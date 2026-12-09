@@ -1,0 +1,186 @@
+[
+ {
+  "check": "static.designs.flywheel.found_share >= 0.80",
+  "holds": true,
+  "id": "finds-unmarked-kids-videos",
+  "lhs": 0.9473684210526315,
+  "rhs": 0.8,
+  "text": "The flywheel finds at least 80% of child-directed videos whose creator setting says \"not made for kids\""
+ },
+ {
+  "check": "static.diff.flywheel_vs_status_quo_found.lo >= 0.25",
+  "holds": true,
+  "id": "beats-keyword-rules",
+  "lhs": 0.3233082706766917,
+  "rhs": 0.25,
+  "text": "It finds at least 25 points more of them than keyword rules (lower end of the paired 95% interval)"
+ },
+ {
+  "check": "static.diff.flywheel_vs_student_found.lo >= 0.25",
+  "holds": true,
+  "id": "beats-student-alone",
+  "lhs": 0.42105263157894735,
+  "rhs": 0.25,
+  "text": "Routing risky videos to the LLM finds at least 25 points more of them than the distilled student alone (lower end)"
+ },
+ {
+  "check": "static.designs.flywheel.wrong_switch_per_million <= 0.25 * static.designs.teacher_all.wrong_switch_per_million",
+  "holds": true,
+  "id": "fewer-wrong-switches",
+  "lhs": 2777.777777777778,
+  "rhs": 4761.9047619047615,
+  "text": "It switches at most a quarter as many creators' settings wrongly as the LLM on every video"
+ },
+ {
+  "check": "static.designs.flywheel.kids_recall >= static.designs.student.kids_recall + 0.03",
+  "holds": true,
+  "id": "kids-recall-over-student",
+  "lhs": 0.9368575624082232,
+  "rhs": 0.9139941262848752,
+  "text": "Its made-for-kids recall is at least 3 points above the student alone"
+ },
+ {
+  "check": "static.diff.flywheel_vs_status_quo_f1.lo >= 0.10",
+  "holds": true,
+  "id": "entity-f1-over-rules",
+  "lhs": 0.1530026455026455,
+  "rhs": 0.1,
+  "text": "Entity F1 is at least 10 points above alias lookup (lower end of the paired interval)"
+ },
+ {
+  "check": "static.designs.student.f1 >= static.designs.teacher_all.f1 - 0.03",
+  "holds": true,
+  "id": "student-close-to-teacher",
+  "lhs": 0.9697202976648703,
+  "rhs": 0.9324599615631005,
+  "text": "The distilled student's entity F1 is within 3 points of the grounded LLM teacher, or better"
+ },
+ {
+  "check": "static.designs.teacher_raw.hallucinated_per_million - static.designs.flywheel.hallucinated_per_million > 0",
+  "holds": true,
+  "id": "grounding-removes-fabrications",
+  "lhs": 1984.126984126984,
+  "rhs": 0.0,
+  "text": "The raw LLM publishes ids that are not in the graph; after grounding the flywheel publishes none"
+ },
+ {
+  "check": "static.designs.flywheel.hallucinated_per_million <= 0",
+  "holds": true,
+  "id": "grounding-zero",
+  "lhs": 0.0,
+  "rhs": 0.0,
+  "text": "The flywheel publishes no id that is not in the knowledge graph"
+ },
+ {
+  "check": "static.designs.flywheel.teacher_eur_per_million <= 0.45 * static.designs.teacher_all.teacher_eur_per_million",
+  "holds": true,
+  "id": "llm-cost",
+  "lhs": 104.57932539682537,
+  "rhs": 177.76607142857142,
+  "text": "The flywheel spends at most 45% of the LLM bill of labelling every video with the LLM"
+ },
+ {
+  "check": "optimisation.float32.bytes >= 2.5 * optimisation.int8.bytes",
+  "holds": true,
+  "id": "int8-smaller",
+  "lhs": 263676.0,
+  "rhs": 222732.5,
+  "text": "int8 quantisation makes the student at least 2.5 times smaller on disk"
+ },
+ {
+  "check": "optimisation.int8.same_audience_as_float32 >= 0.99",
+  "holds": true,
+  "id": "int8-same-audience",
+  "lhs": 0.995,
+  "rhs": 0.99,
+  "text": "The int8 student gives the same audience as float32 on at least 99% of videos"
+ },
+ {
+  "check": "optimisation.int8.f1 >= optimisation.float32.f1 - 0.005",
+  "holds": true,
+  "id": "int8-same-f1",
+  "lhs": 0.9698602026420418,
+  "rhs": 0.9647202976648703,
+  "text": "The int8 student's entity F1 is within half a point of float32"
+ },
+ {
+  "check": "optimisation.profile_float32.videos_per_second >= 1000",
+  "holds": true,
+  "id": "student-throughput",
+  "lhs": 4662.126567690604,
+  "rhs": 1000.0,
+  "text": "The student labels at least 1,000 videos per second on one CPU core, candidate generation included"
+ },
+ {
+  "check": "optimisation.float32.audience_accuracy - optimisation.pruned_3pct.audience_accuracy >= 0.015",
+  "holds": true,
+  "id": "pruning-costs-accuracy",
+  "lhs": 0.03809523809523818,
+  "rhs": 0.015,
+  "text": "Negative result: pruning to 3% of weights costs at least 1.5 points of audience accuracy"
+ },
+ {
+  "check": "beam.identical_to_python >= 1",
+  "holds": true,
+  "id": "beam-matches-python",
+  "lhs": 1.0,
+  "rhs": 1.0,
+  "text": "The Apache Beam job produces the same labels and actions as the plain-Python path, video for video"
+ },
+ {
+  "check": "stream.gated.summary.incident_days_caught >= 7",
+  "holds": true,
+  "id": "gates-catch-incidents",
+  "lhs": 9.0,
+  "rhs": 7.0,
+  "text": "The gates act on at least 7 of the 11 incident days"
+ },
+ {
+  "check": "stream.gated.summary.false_quarantines <= 2",
+  "holds": true,
+  "id": "few-false-quarantines",
+  "lhs": 0.0,
+  "rhs": 2.0,
+  "text": "At most 2 of the 19 clean days are quarantined"
+ },
+ {
+  "check": "stream.gated.summary.silver_from_incident <= 0.70 * stream.ungated.summary.silver_from_incident",
+  "holds": true,
+  "id": "protects-silver-set",
+  "lhs": 718.0,
+  "rhs": 1075.1999999999998,
+  "text": "At most 70% as many teacher labels made under an incident reach the training set as without gates"
+ },
+ {
+  "check": "stream.ungated.summary.bad_model_days - stream.gated.summary.bad_model_days >= 1",
+  "holds": true,
+  "id": "no-bad-model-served",
+  "lhs": 4.0,
+  "rhs": 1.0,
+  "text": "No known-bad student (training-data bug, serving skew) serves a single day with release checks; without them one does"
+ },
+ {
+  "check": "stream.gated.summary.bad_model_days <= 0",
+  "holds": true,
+  "id": "no-bad-model-served-zero",
+  "lhs": 0.0,
+  "rhs": 0.0,
+  "text": "With release checks, bad models serve on zero days"
+ },
+ {
+  "check": "stream.ungated.summary.teacher_share_last_days >= 2 * stream.ungated.summary.teacher_share_before",
+  "holds": true,
+  "id": "broken-model-raises-llm-bill",
+  "lhs": 0.7025,
+  "rhs": 0.3614285714285715,
+  "text": "Without release checks the broken student hides behind the cascade and at least doubles the share of videos sent to the LLM over the last three days"
+ },
+ {
+  "check": "stream.gated.summary.teacher_share_last_days <= 1.5 * stream.gated.summary.teacher_share_before",
+  "holds": true,
+  "id": "llm-bill-steady-with-checks",
+  "lhs": 0.24333333333333332,
+  "rhs": 0.32089285714285715,
+  "text": "With release checks the LLM share over the last three days stays within 1.5 times the week before"
+ }
+]

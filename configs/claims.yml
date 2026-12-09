@@ -1,0 +1,77 @@
+# Written after the dev run and before the held-out run, then committed. The held-out split is different channels
+# with more French and German, noisier captions, more mixed channels and more new releases. Thresholds sit below the
+# dev numbers so they test the method, not the dev values. Checked once against results/heldout.json.
+claims:
+  # ---- the families problem: child-directed videos under a "not made for kids" setting
+  - id: finds-unmarked-kids-videos
+    text: The flywheel finds at least 80% of child-directed videos whose creator setting says "not made for kids"
+    check: static.designs.flywheel.found_share >= 0.80
+  - id: beats-keyword-rules
+    text: It finds at least 25 points more of them than keyword rules (lower end of the paired 95% interval)
+    check: static.diff.flywheel_vs_status_quo_found.lo >= 0.25
+  - id: beats-student-alone
+    text: Routing risky videos to the LLM finds at least 25 points more of them than the distilled student alone (lower end)
+    check: static.diff.flywheel_vs_student_found.lo >= 0.25
+  - id: fewer-wrong-switches
+    text: It switches at most a quarter as many creators' settings wrongly as the LLM on every video
+    check: static.designs.flywheel.wrong_switch_per_million <= 0.25 * static.designs.teacher_all.wrong_switch_per_million
+  - id: kids-recall-over-student
+    text: Its made-for-kids recall is at least 3 points above the student alone
+    check: static.designs.flywheel.kids_recall >= static.designs.student.kids_recall + 0.03
+  # ---- knowledge: entities
+  - id: entity-f1-over-rules
+    text: Entity F1 is at least 10 points above alias lookup (lower end of the paired interval)
+    check: static.diff.flywheel_vs_status_quo_f1.lo >= 0.10
+  - id: student-close-to-teacher
+    text: The distilled student's entity F1 is within 3 points of the grounded LLM teacher, or better
+    check: static.designs.student.f1 >= static.designs.teacher_all.f1 - 0.03
+  - id: grounding-removes-fabrications
+    text: The raw LLM publishes ids that are not in the graph; after grounding the flywheel publishes none
+    check: static.designs.teacher_raw.hallucinated_per_million - static.designs.flywheel.hallucinated_per_million > 0
+  - id: grounding-zero
+    text: The flywheel publishes no id that is not in the knowledge graph
+    check: static.designs.flywheel.hallucinated_per_million <= 0
+  # ---- cost and serving
+  - id: llm-cost
+    text: The flywheel spends at most 45% of the LLM bill of labelling every video with the LLM
+    check: static.designs.flywheel.teacher_eur_per_million <= 0.45 * static.designs.teacher_all.teacher_eur_per_million
+  - id: int8-smaller
+    text: int8 quantisation makes the student at least 2.5 times smaller on disk
+    check: optimisation.float32.bytes >= 2.5 * optimisation.int8.bytes
+  - id: int8-same-audience
+    text: The int8 student gives the same audience as float32 on at least 99% of videos
+    check: optimisation.int8.same_audience_as_float32 >= 0.99
+  - id: int8-same-f1
+    text: The int8 student's entity F1 is within half a point of float32
+    check: optimisation.int8.f1 >= optimisation.float32.f1 - 0.005
+  - id: student-throughput
+    text: The student labels at least 1,000 videos per second on one CPU core, candidate generation included
+    check: optimisation.profile_float32.videos_per_second >= 1000
+  - id: pruning-costs-accuracy
+    text: "Negative result: pruning to 3% of weights costs at least 1.5 points of audience accuracy"
+    check: optimisation.float32.audience_accuracy - optimisation.pruned_3pct.audience_accuracy >= 0.015
+  - id: beam-matches-python
+    text: The Apache Beam job produces the same labels and actions as the plain-Python path, video for video
+    check: beam.identical_to_python >= 1
+  # ---- the thirty-day stream: gates and model releases
+  - id: gates-catch-incidents
+    text: The gates act on at least 7 of the 11 incident days
+    check: stream.gated.summary.incident_days_caught >= 7
+  - id: few-false-quarantines
+    text: At most 2 of the 19 clean days are quarantined
+    check: stream.gated.summary.false_quarantines <= 2
+  - id: protects-silver-set
+    text: At most 70% as many teacher labels made under an incident reach the training set as without gates
+    check: stream.gated.summary.silver_from_incident <= 0.70 * stream.ungated.summary.silver_from_incident
+  - id: no-bad-model-served
+    text: No known-bad student (training-data bug, serving skew) serves a single day with release checks; without them one does
+    check: stream.ungated.summary.bad_model_days - stream.gated.summary.bad_model_days >= 1
+  - id: no-bad-model-served-zero
+    text: With release checks, bad models serve on zero days
+    check: stream.gated.summary.bad_model_days <= 0
+  - id: broken-model-raises-llm-bill
+    text: Without release checks the broken student hides behind the cascade and at least doubles the share of videos sent to the LLM over the last three days
+    check: stream.ungated.summary.teacher_share_last_days >= 2 * stream.ungated.summary.teacher_share_before
+  - id: llm-bill-steady-with-checks
+    text: With release checks the LLM share over the last three days stays within 1.5 times the week before
+    check: stream.gated.summary.teacher_share_last_days <= 1.5 * stream.gated.summary.teacher_share_before

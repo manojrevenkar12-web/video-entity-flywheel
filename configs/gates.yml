@@ -1,0 +1,9 @@
+# Data-quality gates on each day's teacher labels. Tuned on dev's clean days, then frozen.
+warmup_days: 4
+baseline_days: 7
+completeness: {max_coverage_drop: 0.15, min_token_ratio: 0.75}
+canary: {min_items: 10, min_drop: 0.12, z: 3.5}
+audience: {max_psi: 0.08}
+grounding: {max_rise: 0.04}
+entity_surge: {min_share: 0.03, ratio: 4.0}
+new_names: {max_rise: 0.04, min_count: 3}

@@ -1,0 +1,14 @@
+# How the production flywheel decides. Thresholds are tuned on dev validation channels only and then frozen.
+cascade:
+  send_to_teacher_below_confidence: 0.35   # student confidence under this goes to the LLM teacher
+  send_to_teacher_if_kids_from: 0.15       # and so does any "not made for kids" video the student thinks might be
+made_for_kids:
+  auto_redesignate_at: 0.90                # p(made for kids) at or above: switch the video's setting, with an audit record
+  review_from: 0.45                        # between this and auto: queue for a human reviewer, highest first
+  review_budget_share: 0.004               # reviewer capacity, as a share of videos labelled (4,000 per million)
+  reviewer_accuracy: 0.97
+  prior: 0.20                              # share of uploads made for kids, for combining teacher and student
+teacher_p_kids: {kids: 0.93, general: 0.06, mature: 0.02}   # what a teacher answer counts as, in probability
+costs:                                      # assumptions, not quotes
+  vcpu_hour_eur: 0.04
+  review_eur: 0.60                          # about two minutes of a trained reviewer

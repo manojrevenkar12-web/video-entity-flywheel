@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 346" width="860" height="346" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Thirty days of production: the LLM share, incidents, and what the gates did">
+<rect width="860" height="346" fill="#fff"/>
+<text x="20" y="30" font-size="17" font-weight="600" fill="#1d2433">Thirty days of production: the LLM share, incidents, and what the gates did</text>
+<line x1="20" y1="49" x2="34" y2="49" stroke="#c46a1c" stroke-width="2"/><text x="39" y="53" font-size="12" fill="#5b6475">Share of videos sent to the LLM, no gates</text>
+<line x1="330" y1="49" x2="344" y2="49" stroke="#2f5aa8" stroke-width="2"/><text x="349" y="53" font-size="12" fill="#5b6475">Same, with gates and release checks</text>
+<rect x="610" y="44" width="12" height="10" fill="#f4dcd2"/><text x="627" y="53" font-size="12" fill="#5b6475">Incident day</text>
+<rect x="188.3" y="70" width="25.7" height="190" fill="#f4dcd2"><title>day 6: teacher_rollout_fr</title></rect>
+<rect x="214.0" y="70" width="25.7" height="190" fill="#f4dcd2"><title>day 7: teacher_rollout_fr</title></rect>
+<rect x="239.7" y="70" width="25.7" height="190" fill="#f4dcd2"><title>day 8: teacher_rollout_fr</title></rect>
+<rect x="316.7" y="70" width="25.7" height="190" fill="#f4dcd2"><title>day 11: captions_outage</title></rect>
+<rect x="342.3" y="70" width="25.7" height="190" fill="#f4dcd2"><title>day 12: captions_outage</title></rect>
+<rect x="470.7" y="70" width="25.7" height="190" fill="#f4dcd2"><title>day 17: new_releases</title></rect>
+<rect x="496.3" y="70" width="25.7" height="190" fill="#f4dcd2"><title>day 18: new_releases</title></rect>
+<rect x="522.0" y="70" width="25.7" height="190" fill="#f4dcd2"><title>day 19: new_releases</title></rect>
+<rect x="599.0" y="70" width="25.7" height="190" fill="#f4dcd2"><title>day 22: prompt_edit</title></rect>
+<rect x="624.7" y="70" width="25.7" height="190" fill="#f4dcd2"><title>day 23: prompt_edit</title></rect>
+<rect x="650.3" y="70" width="25.7" height="190" fill="#f4dcd2"><title>day 24: prompt_edit</title></rect>
+<line x1="60" y1="260.0" x2="830" y2="260.0" stroke="#e3e6ec"/>
+<text x="52" y="264.0" font-size="11" fill="#5b6475" text-anchor="end">0%</text>
+<line x1="60" y1="212.5" x2="830" y2="212.5" stroke="#e3e6ec"/>
+<text x="52" y="216.5" font-size="11" fill="#5b6475" text-anchor="end">25%</text>
+<line x1="60" y1="165.0" x2="830" y2="165.0" stroke="#e3e6ec"/>
+<text x="52" y="169.0" font-size="11" fill="#5b6475" text-anchor="end">50%</text>
+<line x1="60" y1="117.5" x2="830" y2="117.5" stroke="#e3e6ec"/>
+<text x="52" y="121.5" font-size="11" fill="#5b6475" text-anchor="end">75%</text>
+<line x1="60" y1="70.0" x2="830" y2="70.0" stroke="#e3e6ec"/>
+<text x="52" y="74.0" font-size="11" fill="#5b6475" text-anchor="end">100%</text>
+<polyline points="72.8,211.1 98.5,205.8 124.2,207.3 149.8,213.9 175.5,203.5 201.2,214.4 226.8,217.7 252.5,206.8 278.2,220.6 303.8,212.0 329.5,196.3 355.2,199.7 380.8,214.4 406.5,205.8 432.2,212.5 457.8,222.9 483.5,222.0 509.2,217.7 534.8,216.8 560.5,218.7 586.2,219.2 611.8,222.9 637.5,228.7 663.2,227.7 688.8,228.2 714.5,226.3 740.2,226.8 765.8,129.4 791.5,127.0 817.2,123.2" fill="none" stroke="#c46a1c" stroke-width="2"/>
+<polyline points="72.8,211.1 98.5,205.8 124.2,207.3 149.8,213.9 175.5,203.5 201.2,214.4 226.8,217.7 252.5,206.8 278.2,220.6 303.8,212.0 329.5,209.2 355.2,214.9 380.8,214.4 406.5,205.8 432.2,212.5 457.8,213.9 483.5,212.5 509.2,209.7 534.8,210.6 560.5,213.0 586.2,212.5 611.8,219.2 637.5,224.8 663.2,222.5 688.8,219.2 714.5,215.8 740.2,221.5 765.8,203.5 791.5,222.0 817.2,215.8" fill="none" stroke="#2f5aa8" stroke-width="2"/>
+<text x="201.2" y="278" font-size="11" font-weight="700" fill="#1d2433" text-anchor="middle">Q<title>canary: teacher audience accuracy fell in fr; canary: teacher audience accuracy fell in all</title></text>
+<text x="226.8" y="278" font-size="11" font-weight="700" fill="#1d2433" text-anchor="middle">Q<title>canary: teacher audience accuracy fell in fr</title></text>
+<text x="329.5" y="278" font-size="11" font-weight="700" fill="#1d2433" text-anchor="middle">Q<title>completeness: transcripts missing upstream</title></text>
+<text x="355.2" y="278" font-size="11" font-weight="700" fill="#1d2433" text-anchor="middle">Q<title>completeness: transcripts missing upstream</title></text>
+<text x="483.5" y="278" font-size="11" font-weight="700" fill="#1d2433" text-anchor="middle">P<title>new_names: a wave of names that are not in the graph</title></text>
+<text x="509.2" y="278" font-size="11" font-weight="700" fill="#1d2433" text-anchor="middle">P<title>new_names: a wave of names that are not in the graph</title></text>
+<text x="534.8" y="278" font-size="11" font-weight="700" fill="#1d2433" text-anchor="middle">P<title>new_names: a wave of names that are not in the graph</title></text>
+<text x="611.8" y="278" font-size="11" font-weight="700" fill="#1d2433" text-anchor="middle">Q<title>canary: teacher audience accuracy fell in fr</title></text>
+<text x="637.5" y="278" font-size="11" font-weight="700" fill="#1d2433" text-anchor="middle">Q<title>canary: teacher audience accuracy fell in fr; canary: teacher audience accuracy fell in all</title></text>
+<text x="740.2" y="294" font-size="11" fill="#a8321c" text-anchor="middle">✕<title>blocked student-v3-joinbug</title></text>
+<text x="765.8" y="294" font-size="11" fill="#a8321c" text-anchor="middle">✕<title>rolled back student-v3</title></text>
+<text x="72.8" y="312" font-size="11" fill="#5b6475" text-anchor="middle">day 1</text>
+<text x="149.8" y="312" font-size="11" fill="#5b6475" text-anchor="middle">day 4</text>
+<text x="226.8" y="312" font-size="11" fill="#5b6475" text-anchor="middle">day 7</text>
+<text x="303.8" y="312" font-size="11" fill="#5b6475" text-anchor="middle">day 10</text>
+<text x="380.8" y="312" font-size="11" fill="#5b6475" text-anchor="middle">day 13</text>
+<text x="457.8" y="312" font-size="11" fill="#5b6475" text-anchor="middle">day 16</text>
+<text x="534.8" y="312" font-size="11" fill="#5b6475" text-anchor="middle">day 19</text>
+<text x="611.8" y="312" font-size="11" fill="#5b6475" text-anchor="middle">day 22</text>
+<text x="688.8" y="312" font-size="11" fill="#5b6475" text-anchor="middle">day 25</text>
+<text x="765.8" y="312" font-size="11" fill="#5b6475" text-anchor="middle">day 28</text>
+<text x="60" y="338" font-size="11" fill="#5b6475">Q = batch quarantined and re-run after the fix, P = labels resting on new names held, ✕ = model blocked or rolled back</text>
+</svg>
