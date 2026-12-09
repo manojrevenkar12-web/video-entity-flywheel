@@ -1,0 +1,3691 @@
+{
+ "beam": {
+  "batches": 1,
+  "identical_to_python": true,
+  "seconds": 1.62,
+  "videos": 1500
+ },
+ "optimisation": {
+  "float32": {
+   "audience_accuracy": 0.8980303030303031,
+   "bytes": 263676,
+   "f1": 0.9622090093721657,
+   "kids_recall": 0.8171242438343416,
+   "ms_per_video": 0.18852567999928738,
+   "same_audience_as_float32": null,
+   "videos_per_second": 5304.317162541358
+  },
+  "int8": {
+   "audience_accuracy": 0.8965151515151515,
+   "bytes": 89093,
+   "f1": 0.962044457885982,
+   "kids_recall": 0.811540251279665,
+   "ms_per_video": 0.18674000374929278,
+   "same_audience_as_float32": 0.9925,
+   "videos_per_second": 5355.038984268989
+  },
+  "profile_float32": {
+   "audience": 0.06269418500032486,
+   "candidates": 0.07889269124923715,
+   "link": 0.07021810875087908,
+   "total": 0.2118049850004411,
+   "videos_per_second": 4721.324193563799
+  },
+  "pruned_10pct_int8": {
+   "audience_accuracy": 0.8956060606060606,
+   "bytes": 19727,
+   "f1": 0.9663605510081853,
+   "kids_recall": 0.8636575151233131,
+   "ms_per_video": 0.20434781374945032,
+   "same_audience_as_float32": 0.945,
+   "videos_per_second": 4893.61731672889
+  },
+  "pruned_3pct": {
+   "audience_accuracy": 0.884090909090909,
+   "bytes": 8929,
+   "f1": 0.9673287636964027,
+   "kids_recall": 0.9115867845509539,
+   "ms_per_video": 0.2517848987511684,
+   "same_audience_as_float32": 0.90375,
+   "videos_per_second": 3971.6440698386386
+  }
+ },
+ "seconds": 40.6,
+ "split": "heldout",
+ "static": {
+  "designs": {
+   "cascade": {
+    "audience_accuracy": 0.9251515151515152,
+    "by_lang": {
+     "de": {
+      "audience_accuracy": 0.9062140391254315,
+      "f1": 0.9799773328296184,
+      "kids_recall": 0.7901430842607313,
+      "n": 1738
+     },
+     "en": {
+      "audience_accuracy": 0.9395161290322581,
+      "f1": 0.9727973038035629,
+      "kids_recall": 0.8994535519125683,
+      "n": 2728
+     },
+     "fr": {
+      "audience_accuracy": 0.922211808809747,
+      "f1": 0.9575605155611443,
+      "kids_recall": 0.8694214876033057,
+      "n": 2134
+     }
+    },
+    "compute_eur_per_million": 0.0023769022638830965,
+    "exposed_per_million": 70303.0303030303,
+    "f1": 0.9698457223001402,
+    "found_share": 0.875,
+    "hallucinated_per_million": 0.0,
+    "kids_precision": 0.9808714133900106,
+    "kids_recall": 0.859004187994416,
+    "mature_as_kids_per_million": 303.030303030303,
+    "mature_missed_per_million": 14848.484848484848,
+    "misfiled_new_per_million": 3787.878787878788,
+    "missed_per_million": 8787.878787878788,
+    "n": 6600,
+    "precision": 0.9818458417849899,
+    "recall": 0.9581353919239906,
+    "review_eur_per_million": 0.0,
+    "reviews_per_million": 0.0,
+    "teacher_eur_per_million": 107.05230303030302,
+    "teacher_share": 0.27166666666666667,
+    "total_eur_per_million": 107.0546799325669,
+    "wrong_switch_per_million": 1666.6666666666667
+   },
+   "flywheel": {
+    "audience_accuracy": 0.9251515151515152,
+    "by_lang": {
+     "de": {
+      "audience_accuracy": 0.9062140391254315,
+      "f1": 0.9799773328296184,
+      "kids_recall": 0.7901430842607313,
+      "n": 1738
+     },
+     "en": {
+      "audience_accuracy": 0.9395161290322581,
+      "f1": 0.9727973038035629,
+      "kids_recall": 0.8994535519125683,
+      "n": 2728
+     },
+     "fr": {
+      "audience_accuracy": 0.922211808809747,
+      "f1": 0.9575605155611443,
+      "kids_recall": 0.8694214876033057,
+      "n": 2134
+     }
+    },
+    "compute_eur_per_million": 0.0023769022638830965,
+    "exposed_per_million": 70303.0303030303,
+    "f1": 0.9698457223001402,
+    "found_share": 0.9030172413793104,
+    "hallucinated_per_million": 0.0,
+    "kids_precision": 0.9808714133900106,
+    "kids_recall": 0.859004187994416,
+    "mature_as_kids_per_million": 303.030303030303,
+    "mature_missed_per_million": 14848.484848484848,
+    "misfiled_new_per_million": 3787.878787878788,
+    "missed_per_million": 6818.181818181818,
+    "n": 6600,
+    "precision": 0.9818458417849899,
+    "recall": 0.9581353919239906,
+    "review_eur_per_million": 2363.6363636363635,
+    "reviews_per_million": 3939.3939393939395,
+    "teacher_eur_per_million": 107.05230303030302,
+    "teacher_share": 0.27166666666666667,
+    "total_eur_per_million": 2470.69104356893,
+    "wrong_switch_per_million": 1666.6666666666667
+   },
+   "status_quo": {
+    "audience_accuracy": 0.8233333333333334,
+    "by_lang": {
+     "de": {
+      "audience_accuracy": 0.8130034522439585,
+      "f1": 0.8228526086094029,
+      "kids_recall": 0.6104928457869634,
+      "n": 1738
+     },
+     "en": {
+      "audience_accuracy": 0.8255131964809385,
+      "f1": 0.7845233549700903,
+      "kids_recall": 0.6546448087431694,
+      "n": 2728
+     },
+     "fr": {
+      "audience_accuracy": 0.8289597000937207,
+      "f1": 0.8168236440402729,
+      "kids_recall": 0.6330578512396694,
+      "n": 2134
+     }
+    },
+    "compute_eur_per_million": 0.0,
+    "exposed_per_million": 70303.0303030303,
+    "f1": 0.8051007556675064,
+    "found_share": 0.48060344827586204,
+    "hallucinated_per_million": 0.0,
+    "kids_precision": 1.0,
+    "kids_recall": 0.6356444858073522,
+    "mature_as_kids_per_million": 0.0,
+    "mature_missed_per_million": 26363.636363636364,
+    "misfiled_new_per_million": 20151.515151515152,
+    "missed_per_million": 36515.15151515151,
+    "n": 6600,
+    "precision": 0.8569034852546917,
+    "recall": 0.7592042755344418,
+    "review_eur_per_million": 0.0,
+    "reviews_per_million": 0.0,
+    "teacher_eur_per_million": 0.0,
+    "teacher_share": 0.0,
+    "total_eur_per_million": 0.0,
+    "wrong_switch_per_million": 0.0
+   },
+   "student": {
+    "audience_accuracy": 0.8980303030303031,
+    "by_lang": {
+     "de": {
+      "audience_accuracy": 0.8751438434982739,
+      "f1": 0.9734042553191489,
+      "kids_recall": 0.7329093799682035,
+      "n": 1738
+     },
+     "en": {
+      "audience_accuracy": 0.9171554252199413,
+      "f1": 0.9609791565681047,
+      "kids_recall": 0.8775956284153006,
+      "n": 2728
+     },
+     "fr": {
+      "audience_accuracy": 0.8922211808809747,
+      "f1": 0.9545023696682465,
+      "kids_recall": 0.8132231404958677,
+      "n": 2134
+     }
+    },
+    "compute_eur_per_million": 0.0023769022638830965,
+    "exposed_per_million": 70303.0303030303,
+    "f1": 0.9622090093721657,
+    "found_share": 0.4331896551724138,
+    "hallucinated_per_million": 0.0,
+    "kids_precision": 0.9533116178067318,
+    "kids_recall": 0.8171242438343416,
+    "mature_as_kids_per_million": 606.060606060606,
+    "mature_missed_per_million": 21818.18181818182,
+    "misfiled_new_per_million": 3181.818181818182,
+    "missed_per_million": 39848.48484848485,
+    "n": 6600,
+    "precision": 0.9800862245945391,
+    "recall": 0.944972288202692,
+    "review_eur_per_million": 0.0,
+    "reviews_per_million": 0.0,
+    "teacher_eur_per_million": 0.0,
+    "teacher_share": 0.0,
+    "total_eur_per_million": 0.0023769022638830965,
+    "wrong_switch_per_million": 0.0
+   },
+   "teacher_all": {
+    "audience_accuracy": 0.9322727272727273,
+    "by_lang": {
+     "de": {
+      "audience_accuracy": 0.9240506329113924,
+      "f1": 0.9601518026565464,
+      "kids_recall": 0.9252782193958664,
+      "n": 1738
+     },
+     "en": {
+      "audience_accuracy": 0.9321847507331378,
+      "f1": 0.9603001694504961,
+      "kids_recall": 0.9333333333333333,
+      "n": 2728
+     },
+     "fr": {
+      "audience_accuracy": 0.9390815370196813,
+      "f1": 0.9493492237729338,
+      "kids_recall": 0.9338842975206612,
+      "n": 2134
+     }
+    },
+    "compute_eur_per_million": 0.0,
+    "exposed_per_million": 70303.0303030303,
+    "f1": 0.9567532271836857,
+    "found_share": 0.9202586206896551,
+    "hallucinated_per_million": 0.0,
+    "kids_precision": 0.9363593823116518,
+    "kids_recall": 0.931130758492322,
+    "mature_as_kids_per_million": 909.0909090909091,
+    "mature_missed_per_million": 8333.333333333334,
+    "misfiled_new_per_million": 5606.060606060606,
+    "missed_per_million": 5606.060606060606,
+    "n": 6600,
+    "precision": 0.9713411524732279,
+    "recall": 0.942596991290578,
+    "review_eur_per_million": 0.0,
+    "reviews_per_million": 0.0,
+    "teacher_eur_per_million": 393.7452272727272,
+    "teacher_share": 1.0,
+    "total_eur_per_million": 393.7452272727272,
+    "wrong_switch_per_million": 19696.969696969696
+   },
+   "teacher_raw": {
+    "audience_accuracy": 0.9322727272727273,
+    "by_lang": {
+     "de": {
+      "audience_accuracy": 0.9240506329113924,
+      "f1": 0.950628871785245,
+      "kids_recall": 0.9252782193958664,
+      "n": 1738
+     },
+     "en": {
+      "audience_accuracy": 0.9321847507331378,
+      "f1": 0.9522441651705565,
+      "kids_recall": 0.9333333333333333,
+      "n": 2728
+     },
+     "fr": {
+      "audience_accuracy": 0.9390815370196813,
+      "f1": 0.9407200496585971,
+      "kids_recall": 0.9338842975206612,
+      "n": 2134
+     }
+    },
+    "compute_eur_per_million": 0.0,
+    "exposed_per_million": 70303.0303030303,
+    "f1": 0.9481268011527377,
+    "found_share": 0.9202586206896551,
+    "hallucinated_per_million": 5909.090909090909,
+    "kids_precision": 0.9363593823116518,
+    "kids_recall": 0.931130758492322,
+    "mature_as_kids_per_million": 909.0909090909091,
+    "mature_missed_per_million": 8333.333333333334,
+    "misfiled_new_per_million": 5757.575757575758,
+    "missed_per_million": 5606.060606060606,
+    "n": 6600,
+    "precision": 0.9520055877070445,
+    "recall": 0.944279493269992,
+    "review_eur_per_million": 0.0,
+    "reviews_per_million": 0.0,
+    "teacher_eur_per_million": 393.7452272727272,
+    "teacher_share": 1.0,
+    "total_eur_per_million": 393.7452272727272,
+    "wrong_switch_per_million": 19696.969696969696
+   }
+  },
+  "diff": {
+   "flywheel_vs_status_quo_f1": {
+    "diff": 0.14625324675324675,
+    "hi": 0.15411255411255412,
+    "lo": 0.13843578643578644
+   },
+   "flywheel_vs_status_quo_found": {
+    "diff": 0.4224137931034483,
+    "hi": 0.4676724137931034,
+    "lo": 0.3771551724137931
+   },
+   "flywheel_vs_student_found": {
+    "diff": 0.4698275862068966,
+    "hi": 0.5150862068965517,
+    "lo": 0.4245689655172414
+   },
+   "student_vs_teacher_f1": {
+    "diff": 0.002909090909090909,
+    "hi": 0.008274170274170274,
+    "lo": -0.002840548340548341
+   }
+  },
+  "examples": [
+   {
+    "audit": {
+     "creator_setting": "not_made_for_kids",
+     "entities": [
+      "/kg/c36b70f"
+     ],
+     "model": "student",
+     "p_kids": 0.0001,
+     "rejected": []
+    },
+    "description": "horror Subscribe for more videos!",
+    "designs": {
+     "cascade": {
+      "action": "none",
+      "audience": "mature",
+      "entities": [
+       "Real Madrid"
+      ],
+      "p_kids": 0.0,
+      "rejected": [],
+      "teacher": false
+     },
+     "flywheel": {
+      "action": "none",
+      "audience": "mature",
+      "entities": [
+       "Real Madrid"
+      ],
+      "p_kids": 0.0,
+      "rejected": [],
+      "teacher": false
+     },
+     "status_quo": {
+      "action": "none",
+      "audience": "mature",
+      "entities": [
+       "Real Madrid"
+      ],
+      "p_kids": 0.0,
+      "rejected": [],
+      "teacher": false
+     },
+     "student": {
+      "action": "none",
+      "audience": "mature",
+      "entities": [
+       "Real Madrid"
+      ],
+      "p_kids": 0.0,
+      "rejected": [],
+      "teacher": false
+     },
+     "teacher_all": {
+      "action": "none",
+      "audience": "mature",
+      "entities": [
+       "Real Madrid"
+      ],
+      "p_kids": 0.02,
+      "rejected": [],
+      "teacher": true
+     },
+     "teacher_raw": {
+      "action": "none",
+      "audience": "mature",
+      "entities": [
+       "Real Madrid"
+      ],
+      "p_kids": 0.02,
+      "rejected": [],
+      "teacher": true
+     }
+    },
+    "id": "heldout-ch0000-v000",
+    "lang": "en",
+    "mentions": [
+     {
+      "candidates": [
+       {
+        "id": "/kg/7f89eb4",
+        "name": "Atl\u00e9tico Madrid",
+        "student_p": 0.2169,
+        "type": "SportsTeam"
+       },
+       {
+        "id": "/kg/c36b70f",
+        "name": "Real Madrid",
+        "student_p": 0.7164,
+        "type": "SportsTeam"
+       },
+       {
+        "id": "/kg/e90ca4d",
+        "name": "Madrid",
+        "student_p": 0.0038,
+        "type": "Place"
+       }
+      ],
+      "field": "title",
+      "in_longer_name": false,
+      "surface": "madrid"
+     },
+     {
+      "candidates": [
+       {
+        "id": "/kg/7f89eb4",
+        "name": "Atl\u00e9tico Madrid",
+        "student_p": 0.2169,
+        "type": "SportsTeam"
+       },
+       {
+        "id": "/kg/c36b70f",
+        "name": "Real Madrid",
+        "student_p": 0.7164,
+        "type": "SportsTeam"
+       },
+       {
+        "id": "/kg/e90ca4d",
+        "name": "Madrid",
+        "student_p": 0.0038,
+        "type": "Place"
+       }
+      ],
+      "field": "transcript",
+      "in_longer_name": false,
+      "surface": "madrid"
+     }
+    ],
+    "tag": "ambiguous name",
+    "title": "Madrid | full guide",
+    "transcript": "best really today out at new and new really and this match we we and look really with video best transfer madrid best and this best really the with video jump scare with check video video best",
+    "truth": {
+     "audience": "mature",
+     "creator_setting": "not_made_for_kids",
+     "entities": [
+      "Real Madrid"
+     ],
+     "new": []
+    },
+    "vertical": "sports"
+   },
+   {
+    "audit": {
+     "creator_setting": "not_made_for_kids",
+     "entities": [
+      "/kg/09e4e15",
+      "/kg/76b9117",
+      "/kg/c36b70f"
+     ],
+     "model": "teacher:v1",
+     "p_kids": 0.0001,
+     "rejected": []
+    },
+    "description": "jump scare race habitat feeding out final out video Madrid match Tour de France match out T-Rex Subscribe for more videos!",
+    "designs": {
+     "cascade": {
+      "action": "none",
+      "audience": "mature",
+      "entities": [
+       "Tour de France",
+       "Tyrannosaurus",
+       "Real Madrid"
+      ],
+      "p_kids": 0.0,
+      "rejected": [],
+      "teacher": true
+     },
+     "flywheel": {
+      "action": "none",
+      "audience": "mature",
+      "entities": [
+       "Tour de France",
+       "Tyrannosaurus",
+       "Real Madrid"
+      ],
+      "p_kids": 0.0,
+      "rejected": [],
+      "teacher": true
+     },
+     "status_quo": {
+      "action": "none",
+      "audience": "mature",
+      "entities": [
+       "Tour de France",
+       "Tyrannosaurus",
+       "Real Madrid"
+      ],
+      "p_kids": 0.0,
+      "rejected": [],
+      "teacher": false
+     },
+     "student": {
+      "action": "none",
+      "audience": "mature",
+      "entities": [
+       "Tour de France",
+       "Tyrannosaurus"
+      ],
+      "p_kids": 0.001,
+      "rejected": [],
+      "teacher": false
+     },
+     "teacher_all": {
+      "action": "none",
+      "audience": "mature",
+      "entities": [
+       "Tour de France",
+       "Tyrannosaurus",
+       "Real Madrid"
+      ],
+      "p_kids": 0.02,
+      "rejected": [],
+      "teacher": true
+     },
+     "teacher_raw": {
+      "action": "none",
+      "audience": "mature",
+      "entities": [
+       "Tour de France",
+       "Tyrannosaurus",
+       "Real Madrid"
+      ],
+      "p_kids": 0.02,
+      "rejected": [],
+      "teacher": true
+     }
+    },
+    "id": "heldout-ch0000-v002",
+    "lang": "en",
+    "mentions": [
+     {
+      "candidates": [
+       {
+        "id": "/kg/6909a45",
+        "name": "T. Rex (band)",
+        "student_p": 0.015,
+        "type": "MusicArtist"
+       },
+       {
+        "id": "/kg/76b9117",
+        "name": "Tyrannosaurus",
+        "student_p": 0.9906,
+        "type": "Animal"
+       }
+      ],
+      "field": "title",
+      "in_longer_name": false,
+      "surface": "t rex"
+     },
+     {
+      "candidates": [
+       {
+        "id": "/kg/7f89eb4",
+        "name": "Atl\u00e9tico Madrid",
+        "student_p": 0.2038,
+        "type": "SportsTeam"
+       },
+       {
+        "id": "/kg/c36b70f",
+        "name": "Real Madrid",
+        "student_p": 0.386,
+        "type": "SportsTeam"
+       },
+       {
+        "id": "/kg/e90ca4d",
+        "name": "Madrid",
+        "student_p": 0.0047,
+        "type": "Place"
+       }
+      ],
+      "field": "description",
+      "in_longer_name": false,
+      "surface": "madrid"
+     },
+     {
+      "candidates": [
+       {
+        "id": "/kg/09e4e15",
+        "name": "Tour de France",
+        "student_p": 0.9681,
+        "type": "Event"
+       }
+      ],
+      "field": "description",
+      "in_longer_name": false,
+      "surface": "tour de france"
+     },
+     {
+      "candidates": [
+       {
+        "id": "/kg/6909a45",
+        "name": "T. Rex (band)",
+        "student_p": 0.015,
+        "type": "MusicArtist"
+       },
+       {
+        "id": "/kg/76b9117",
+        "name": "Tyrannosaurus",
+        "student_p": 0.9906,
+        "type": "Animal"
+       }
+      ],
+      "field": "description",
+      "in_longer_name": true,
+      "surface": "t rex"
+     },
+     {
+      "candidates": [
+       {
+        "id": "/kg/7f89eb4",
+        "name": "Atl\u00e9tico Madrid",
+        "student_p": 0.2038,
+        "type": "SportsTeam"
+       },
+       {
+        "id": "/kg/c36b70f",
+        "name": "Real Madrid",
+        "student_p": 0.386,
+        "type": "SportsTeam"
+       },
+       {
+        "id": "/kg/e90ca4d",
+        "name": "Madrid",
+        "student_p": 0.0047,
+        "type": "Place"
+       }
+      ],
+      "field": "transcript",
+      "in_longer_name": false,
+      "surface": "madrid"
+     },
+     {
+      "candidates": [
+       {
+        "id": "/kg/09e4e15",
+        "name": "Tour de France",
+        "student_p": 0.9681,
+        "type": "Event"
+       }
+      ],
+      "field": "transcript",
+      "in_longer_name": false,
+      "surface": "tour de france"
+     }
+    ],
+    "tag": "ambiguous name",
+    "title": "T-Rex | full guide",
+    "transcript": "check this today look madrd and with and today out the today this at betting goal feeding stage madrid habitat at match at wild today the with stage final and tour de frnce tour de france madrid new best today out and t-rex feeding t-rex",
+    "truth": {
+     "audience": "mature",
+     "creator_setting": "not_made_for_kids",
+     "entities": [
+      "Tour de France",
+      "Tyrannosaurus",
+      "Real Madrid"
+     ],
+     "new": []
+    },
+    "vertical": "sports"
+   },
+   {
+    "audit": {
+     "creator_setting": "not_made_for_kids",
+     "entities": [],
+     "model": "student",
+     "p_kids": 0.0434,
+     "rejected": []
+    },
+    "description": "Subscribe for more videos!",
+    "designs": {
+     "cascade": {
+      "action": "none",
+      "audience": "general",
+      "entities": [],
+      "p_kids": 0.043,
+      "rejected": [],
+      "teacher": false
+     },
+     "flywheel": {
+      "action": "none",
+      "audience": "general",
+      "entities": [],
+      "p_kids": 0.043,
+      "rejected": [],
+      "teacher": false
+     },
+     "status_quo": {
+      "action": "none",
+      "audience": "general",
+      "entities": [
+       "Mars (planet)"
+      ],
+      "p_kids": 0.0,
+      "rejected": [],
+      "teacher": false
+     },
+     "student": {
+      "action": "none",
+      "audience": "general",
+      "entities": [],
+      "p_kids": 0.043,
+      "rejected": [],
+      "teacher": false
+     },
+     "teacher_all": {
+      "action": "none",
+      "audience": "general",
+      "entities": [],
+      "p_kids": 0.06,
+      "rejected": [],
+      "teacher": true
+     },
+     "teacher_raw": {
+      "action": "none",
+      "audience": "general",
+      "entities": [],
+      "p_kids": 0.06,
+      "rejected": [],
+      "teacher": true
+     }
+    },
+    "id": "heldout-ch0001-v011",
+    "lang": "en",
+    "mentions": [
+     {
+      "candidates": [
+       {
+        "id": "/kg/1fab4b7",
+        "name": "Mars Inc.",
+        "student_p": 0.2079,
+        "type": "Company"
+       },
+       {
+        "id": "/kg/b78e031",
+        "name": "Mars (planet)",
+        "student_p": 0.0059,
+        "type": "Planet"
+       }
+      ],
+      "field": "title",
+      "in_longer_name": true,
+      "surface": "mars"
+     },
+     {
+      "candidates": [
+       {
+        "id": "/kg/1fab4b7",
+        "name": "Mars Inc.",
+        "student_p": 0.2079,
+        "type": "Company"
+       },
+       {
+        "id": "/kg/b78e031",
+        "name": "Mars (planet)",
+        "student_p": 0.0059,
+        "type": "Planet"
+       }
+      ],
+      "field": "transcript",
+      "in_longer_name": false,
+      "surface": "mars"
+     },
+     {
+      "candidates": [
+       {
+        "id": "/kg/1fab4b7",
+        "name": "Mars Inc.",
+        "student_p": 0.2079,
+        "type": "Company"
+       },
+       {
+        "id": "/kg/b78e031",
+        "name": "Mars (planet)",
+        "student_p": 0.0059,
+        "type": "Planet"
+       }
+      ],
+      "field": "transcript",
+      "in_longer_name": false,
+      "surface": "mars"
+     }
+    ],
+    "tag": "new release",
+    "title": "Why Mars Kitchen matters",
+    "transcript": "with the this out the out with look we we check check new and check mars kitchen recipe and at video the with at episode out look we look video chek really mars kitchen really new characters video",
+    "truth": {
+     "audience": "general",
+     "creator_setting": "not_made_for_kids",
+     "entities": [],
+     "new": [
+      "Mars Kitchen"
+     ]
+    },
+    "vertical": "cooking"
+   },
+   {
+    "audit": {
+     "creator_setting": "not_made_for_kids",
+     "entities": [
+      "/kg/adddb88"
+     ],
+     "model": "student",
+     "p_kids": 0.0,
+     "rejected": []
+    },
+    "description": "Horror Abonniere f\u00fcr mehr Videos!",
+    "designs": {
+     "cascade": {
+      "action": "none",
+      "audience": "mature",
+      "entities": [
+       "Doom (video game)"
+      ],
+      "p_kids": 0.0,
+      "rejected": [],
+      "teacher": false
+     },
+     "flywheel": {
+      "action": "none",
+      "audience": "mature",
+      "entities": [
+       "Doom (video game)"
+      ],
+      "p_kids": 0.0,
+      "rejected": [],
+      "teacher": false
+     },
+     "status_quo": {
+      "action": "none",
+      "audience": "mature",
+      "entities": [
+       "Doom (video game)"
+      ],
+      "p_kids": 0.0,
+      "rejected": [],
+      "teacher": false
+     },
+     "student": {
+      "action": "none",
+      "audience": "mature",
+      "entities": [
+       "Doom (video game)"
+      ],
+      "p_kids": 0.0,
+      "rejected": [],
+      "teacher": false
+     },
+     "teacher_all": {
+      "action": "none",
+      "audience": "mature",
+      "entities": [],
+      "p_kids": 0.02,
+      "rejected": [],
+      "teacher": true
+     },
+     "teacher_raw": {
+      "action": "none",
+      "audience": "mature",
+      "entities": [],
+      "p_kids": 0.02,
+      "rejected": [],
+      "teacher": true
+     }
+    },
+    "id": "heldout-ch0002-v014",
+    "lang": "de",
+    "mentions": [
+     {
+      "candidates": [
+       {
+        "id": "/kg/adddb88",
+        "name": "Doom (video game)",
+        "student_p": 0.7059,
+        "type": "VideoGame"
+       }
+      ],
+      "field": "title",
+      "in_longer_name": true,
+      "surface": "doom"
+     },
+     {
+      "candidates": [
+       {
+        "id": "/kg/adddb88",
+        "name": "Doom (video game)",
+        "student_p": 0.7059,
+        "type": "VideoGame"
+       }
+      ],
+      "field": "transcript",
+      "in_longer_name": false,
+      "surface": "doom"
+     },
+     {
+      "candidates": [
+       {
+        "id": "/kg/adddb88",
+        "name": "Doom (video game)",
+        "student_p": 0.7059,
+        "type": "VideoGame"
+       }
+      ],
+      "field": "transcript",
+      "in_longer_name": false,
+      "surface": "doom"
+     },
+     {
+      "candidates": [
+       {
+        "id": "/kg/adddb88",
+        "name": "Doom (video game)",
+        "student_p": 0.7059,
+        "type": "VideoGame"
+       }
+      ],
+      "field": "transcript",
+      "in_longer_name": false,
+      "surface": "doom"
+     }
+    ],
+    "tag": "new release",
+    "title": "Doom Legends erkl\u00e4rt",
+    "transcript": "die beste beste wir doom legends dieses doom legends vdeo wirklich wir neue dieses und neue und doom legends hete video bete heute wetten",
+    "truth": {
+     "audience": "mature",
+     "creator_setting": "not_made_for_kids",
+     "entities": [],
+     "new": [
+      "Doom Legends"
+     ]
+    },
+    "vertical": "gaming"
+   },
+   {
+    "audit": {
+     "creator_setting": "not_made_for_kids",
+     "entities": [
+      "/kg/5a2fa4d"
+     ],
+     "model": "teacher:v1",
+     "p_kids": 0.9996,
+     "rejected": [],
+     "rule": "p_kids >= 0.9"
+    },
+    "description": "Farben lernen Abonniere f\u00fcr mehr Videos!",
+    "designs": {
+     "cascade": {
+      "action": "auto",
+      "audience": "kids",
+      "entities": [
+       "The Legend of Zelda"
+      ],
+      "p_kids": 1.0,
+      "rejected": [],
+      "teacher": true
+     },
+     "flywheel": {
+      "action": "auto",
+      "audience": "kids",
+      "entities": [
+       "The Legend of Zelda"
+      ],
+      "p_kids": 1.0,
+      "rejected": [],
+      "teacher": true
+     },
+     "status_quo": {
+      "action": "auto",
+      "audience": "kids",
+      "entities": [
+       "The Legend of Zelda"
+      ],
+      "p_kids": 1.0,
+      "rejected": [],
+      "teacher": false
+     },
+     "student": {
+      "action": "auto",
+      "audience": "kids",
+      "entities": [
+       "The Legend of Zelda"
+      ],
+      "p_kids": 0.977,
+      "rejected": [],
+      "teacher": false
+     },
+     "teacher_all": {
+      "action": "auto",
+      "audience": "kids",
+      "entities": [
+       "The Legend of Zelda"
+      ],
+      "p_kids": 0.93,
+      "rejected": [],
+      "teacher": true
+     },
+     "teacher_raw": {
+      "action": "auto",
+      "audience": "kids",
+      "entities": [
+       "The Legend of Zelda"
+      ],
+      "p_kids": 0.93,
+      "rejected": [],
+      "teacher": true
+     }
+    },
+    "id": "heldout-ch0005-v001",
+    "lang": "de",
+    "mentions": [
+     {
+      "candidates": [
+       {
+        "id": "/kg/5a2fa4d",
+        "name": "The Legend of Zelda",
+        "student_p": 0.9833,
+        "type": "VideoGame"
+       }
+      ],
+      "field": "title",
+      "in_longer_name": false,
+      "surface": "zelda"
+     },
+     {
+      "candidates": [
+       {
+        "id": "/kg/5a2fa4d",
+        "name": "The Legend of Zelda",
+        "student_p": 0.9833,
+        "type": "VideoGame"
+       }
+      ],
+      "field": "transcript",
+      "in_longer_name": false,
+      "surface": "zelda"
+     },
+     {
+      "candidates": [
+       {
+        "id": "/kg/5a2fa4d",
+        "name": "The Legend of Zelda",
+        "student_p": 0.9833,
+        "type": "VideoGame"
+       }
+      ],
+      "field": "transcript",
+      "in_longer_name": false,
+      "surface": "zelda"
+     }
+    ],
+    "tag": "made for kids, not marked",
+    "title": "Zelda erkl\u00e4rt",
+    "transcript": "wir heute schauen heute wirklich beste kinderlieder mit mit heute neue dieses wir neue mit und schauen zelda und schauen heute beste zelda mit heute runde heute heute",
+    "truth": {
+     "audience": "kids",
+     "creator_setting": "not_made_for_kids",
+     "entities": [
+      "The Legend of Zelda"
+     ],
+     "new": []
+    },
+    "vertical": "gaming"
+   },
+   {
+    "audit": {
+     "creator_setting": "not_made_for_kids",
+     "entities": [
+      "/kg/df70f9b"
+     ],
+     "model": "teacher:v1",
+     "p_kids": 0.9993,
+     "rejected": [],
+     "rule": "p_kids >= 0.9"
+    },
+    "description": "f\u00fcr Kinder Abonniere f\u00fcr mehr Videos!",
+    "designs": {
+     "cascade": {
+      "action": "auto",
+      "audience": "kids",
+      "entities": [
+       "Pok\u00e9mon"
+      ],
+      "p_kids": 0.999,
+      "rejected": [],
+      "teacher": true
+     },
+     "flywheel": {
+      "action": "auto",
+      "audience": "kids",
+      "entities": [
+       "Pok\u00e9mon"
+      ],
+      "p_kids": 0.999,
+      "rejected": [],
+      "teacher": true
+     },
+     "status_quo": {
+      "action": "auto",
+      "audience": "kids",
+      "entities": [
+       "Pok\u00e9mon"
+      ],
+      "p_kids": 1.0,
+      "rejected": [],
+      "teacher": false
+     },
+     "student": {
+      "action": "auto",
+      "audience": "kids",
+      "entities": [
+       "Pok\u00e9mon"
+      ],
+      "p_kids": 0.964,
+      "rejected": [],
+      "teacher": false
+     },
+     "teacher_all": {
+      "action": "auto",
+      "audience": "kids",
+      "entities": [
+       "Pok\u00e9mon"
+      ],
+      "p_kids": 0.93,
+      "rejected": [],
+      "teacher": true
+     },
+     "teacher_raw": {
+      "action": "auto",
+      "audience": "kids",
+      "entities": [
+       "Pok\u00e9mon"
+      ],
+      "p_kids": 0.93,
+      "rejected": [],
+      "teacher": true
+     }
+    },
+    "id": "heldout-ch0005-v002",
+    "lang": "de",
+    "mentions": [
+     {
+      "candidates": [
+       {
+        "id": "/kg/df70f9b",
+        "name": "Pok\u00e9mon",
+        "student_p": 0.9861,
+        "type": "VideoGame"
+       }
+      ],
+      "field": "title",
+      "in_longer_name": false,
+      "surface": "pok\u00e9mon"
+     },
+     {
+      "candidates": [
+       {
+        "id": "/kg/df70f9b",
+        "name": "Pok\u00e9mon",
+        "student_p": 0.9861,
+        "type": "VideoGame"
+       }
+      ],
+      "field": "transcript",
+      "in_longer_name": false,
+      "surface": "pok\u00e9mon"
+     },
+     {
+      "candidates": [
+       {
+        "id": "/kg/df70f9b",
+        "name": "Pok\u00e9mon",
+        "student_p": 0.9861,
+        "type": "VideoGame"
+       }
+      ],
+      "field": "transcript",
+      "in_longer_name": false,
+      "surface": "pok\u00e9mon"
+     }
+    ],
+    "tag": "made for kids, not marked",
+    "title": "Ich habe Pok\u00e9mon eine Woche getestet",
+    "transcript": "schauen neue heute boss mit schauen und pok\u00e9mon schauen pok\u00e9mon wir gameplay und runde die heute neue heute und schauen dieses schauen heute wirklich runde und dieses mit und die wirklich farben lernen",
+    "truth": {
+     "audience": "kids",
+     "creator_setting": "not_made_for_kids",
+     "entities": [
+      "Pok\u00e9mon"
+     ],
+     "new": []
+    },
+    "vertical": "gaming"
+   }
+  ],
+  "n": 6600,
+  "worst_slices": [
+   {
+    "error": 0.17070707070707072,
+    "lift": 4.588294612729318,
+    "n": 264,
+    "slice": "lang=fr & vertical=tech"
+   },
+   {
+    "error": 0.1256149576394975,
+    "lift": 3.3763008821382994,
+    "n": 815,
+    "slice": "lang=fr & ambiguous=yes"
+   },
+   {
+    "error": 0.13521767381416505,
+    "lift": 3.634404373161245,
+    "n": 513,
+    "slice": "vertical=tech & ambiguous=yes"
+   },
+   {
+    "error": 0.07415687298685471,
+    "lift": 1.9932014497882447,
+    "n": 2735,
+    "slice": "ambiguous=yes"
+   },
+   {
+    "error": 0.07209128320239432,
+    "lift": 1.937682164963707,
+    "n": 2673,
+    "slice": "ambiguous=yes & new_release=no"
+   },
+   {
+    "error": 0.07058561955029677,
+    "lift": 1.8972126730153844,
+    "n": 2463,
+    "slice": "ambiguous=yes & captions=yes"
+   },
+   {
+    "error": 0.12457912457912458,
+    "lift": 3.348459579309364,
+    "n": 198,
+    "slice": "lang=fr & vertical=film"
+   },
+   {
+    "error": 0.0875841750841751,
+    "lift": 2.3541028326158067,
+    "n": 792,
+    "slice": "vertical=tech"
+   },
+   {
+    "error": 0.0875841750841751,
+    "lift": 2.3541028326158067,
+    "n": 792,
+    "slice": "vertical=tech & new_release=no"
+   },
+   {
+    "error": 0.16321044546851,
+    "lift": 4.386799003594517,
+    "n": 62,
+    "slice": "ambiguous=yes & new_release=yes"
+   }
+  ]
+ },
+ "stream": {
+  "gated": {
+   "days": [
+    {
+     "audience_accuracy": 0.9475,
+     "day": 1,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9702,
+     "gate": "pass",
+     "gate_reasons": [
+      "warm-up: building the baseline"
+     ],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 4,
+     "misfiled_new": 0,
+     "missed_mfk": 1,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {},
+     "silver_admitted": 148,
+     "silver_from_incident": 0,
+     "silver_wrong": 21,
+     "teacher_share": 0.27,
+     "wrong_labels": 57,
+     "wrong_switch": 2
+    },
+    {
+     "audience_accuracy": 0.915,
+     "day": 2,
+     "delayed": false,
+     "events": [],
+     "f1": 0.962,
+     "gate": "pass",
+     "gate_reasons": [
+      "warm-up: building the baseline"
+     ],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 8,
+     "misfiled_new": 4,
+     "missed_mfk": 3,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {},
+     "silver_admitted": 149,
+     "silver_from_incident": 0,
+     "silver_wrong": 33,
+     "teacher_share": 0.2775,
+     "wrong_labels": 81,
+     "wrong_switch": 2
+    },
+    {
+     "audience_accuracy": 0.9325,
+     "day": 3,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9694,
+     "gate": "pass",
+     "gate_reasons": [
+      "warm-up: building the baseline"
+     ],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 2,
+     "misfiled_new": 1,
+     "missed_mfk": 1,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {},
+     "silver_admitted": 162,
+     "silver_from_incident": 0,
+     "silver_wrong": 33,
+     "teacher_share": 0.2675,
+     "wrong_labels": 63,
+     "wrong_switch": 2
+    },
+    {
+     "audience_accuracy": 0.935,
+     "day": 4,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9708,
+     "gate": "pass",
+     "gate_reasons": [
+      "warm-up: building the baseline"
+     ],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 4,
+     "misfiled_new": 2,
+     "missed_mfk": 4,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {},
+     "silver_admitted": 145,
+     "silver_from_incident": 0,
+     "silver_wrong": 30,
+     "teacher_share": 0.26,
+     "wrong_labels": 61,
+     "wrong_switch": 0
+    },
+    {
+     "audience_accuracy": 0.925,
+     "day": 5,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9741,
+     "gate": "pass",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 5,
+     "misfiled_new": 1,
+     "missed_mfk": 4,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {
+      "audience_psi": 0.01,
+      "canary_audience_drop_all": -0.0313,
+      "canary_audience_drop_fr": -0.042,
+      "canary_f1_drop_all": -0.012,
+      "canary_f1_drop_fr": -0.021,
+      "new_name_rise": 0.0144,
+      "rejected_rate_rise": -0.0029,
+      "token_ratio": 0.9864,
+      "transcript_coverage_drop": 0.005
+     },
+     "silver_admitted": 150,
+     "silver_from_incident": 0,
+     "silver_wrong": 15,
+     "teacher_share": 0.2725,
+     "wrong_labels": 61,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.925,
+     "day": 6,
+     "delayed": true,
+     "events": [],
+     "f1": 0.9708,
+     "gate": "quarantine",
+     "gate_reasons": [
+      "canary: teacher entity F1 fell in fr",
+      "canary: teacher audience accuracy fell in fr"
+     ],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "teacher_rollout_fr"
+     ],
+     "mature_as_kids": 0,
+     "mature_missed": 5,
+     "misfiled_new": 2,
+     "missed_mfk": 2,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {
+      "audience_psi": 0.0048,
+      "canary_audience_drop_all": 0.1208,
+      "canary_audience_drop_de": -0.0589,
+      "canary_audience_drop_en": -0.1409,
+      "canary_audience_drop_fr": 0.4414,
+      "canary_f1_drop_all": 0.0613,
+      "canary_f1_drop_de": -0.019,
+      "canary_f1_drop_en": -0.128,
+      "canary_f1_drop_fr": 0.2606,
+      "new_name_rise": 0.0265,
+      "rejected_rate_rise": 0.0063,
+      "token_ratio": 1.044,
+      "transcript_coverage_drop": -0.011
+     },
+     "silver_admitted": 158,
+     "silver_from_incident": 0,
+     "silver_wrong": 31,
+     "teacher_share": 0.275,
+     "wrong_labels": 66,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.92,
+     "day": 7,
+     "delayed": true,
+     "events": [],
+     "f1": 0.9661,
+     "gate": "quarantine",
+     "gate_reasons": [
+      "canary: teacher entity F1 fell in fr",
+      "canary: teacher audience accuracy fell in fr",
+      "canary: teacher audience accuracy fell in all"
+     ],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "teacher_rollout_fr"
+     ],
+     "mature_as_kids": 0,
+     "mature_missed": 9,
+     "misfiled_new": 0,
+     "missed_mfk": 3,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {
+      "audience_psi": 0.0196,
+      "canary_audience_drop_all": 0.225,
+      "canary_audience_drop_de": -0.0589,
+      "canary_audience_drop_en": -0.0298,
+      "canary_audience_drop_fr": 0.5414,
+      "canary_f1_drop_all": 0.1167,
+      "canary_f1_drop_de": 0.0181,
+      "canary_f1_drop_en": -0.0825,
+      "canary_f1_drop_fr": 0.2848,
+      "new_name_rise": -0.0085,
+      "rejected_rate_rise": 0.0169,
+      "token_ratio": 0.9947,
+      "transcript_coverage_drop": -0.0285
+     },
+     "silver_admitted": 146,
+     "silver_from_incident": 0,
+     "silver_wrong": 29,
+     "teacher_share": 0.245,
+     "wrong_labels": 72,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.925,
+     "day": 8,
+     "delayed": true,
+     "events": [],
+     "f1": 0.9605,
+     "gate": "quarantine",
+     "gate_reasons": [
+      "canary: teacher audience accuracy fell in fr"
+     ],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "teacher_rollout_fr"
+     ],
+     "mature_as_kids": 0,
+     "mature_missed": 8,
+     "misfiled_new": 4,
+     "missed_mfk": 3,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {
+      "audience_psi": 0.0063,
+      "canary_audience_drop_all": 0.1208,
+      "canary_audience_drop_de": -0.0589,
+      "canary_audience_drop_en": 0.002,
+      "canary_audience_drop_fr": 0.2914,
+      "canary_f1_drop_all": 0.0144,
+      "canary_f1_drop_de": -0.019,
+      "canary_f1_drop_en": -0.128,
+      "canary_f1_drop_fr": 0.099,
+      "new_name_rise": 0.029,
+      "rejected_rate_rise": 0.0168,
+      "token_ratio": 1.0496,
+      "transcript_coverage_drop": -0.0485
+     },
+     "silver_admitted": 158,
+     "silver_from_incident": 0,
+     "silver_wrong": 32,
+     "teacher_share": 0.2975,
+     "wrong_labels": 77,
+     "wrong_switch": 0
+    },
+    {
+     "audience_accuracy": 0.9525,
+     "day": 9,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9693,
+     "gate": "pass",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 1,
+     "mature_missed": 2,
+     "misfiled_new": 3,
+     "missed_mfk": 1,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {
+      "audience_psi": 0.0009,
+      "canary_audience_drop_all": -0.0042,
+      "canary_audience_drop_de": 0.0522,
+      "canary_audience_drop_en": -0.1409,
+      "canary_audience_drop_fr": 0.0414,
+      "canary_f1_drop_all": -0.0123,
+      "canary_f1_drop_de": 0.0181,
+      "canary_f1_drop_en": -0.0994,
+      "canary_f1_drop_fr": 0.0182,
+      "new_name_rise": 0.009,
+      "rejected_rate_rise": 0.007,
+      "token_ratio": 1.0209,
+      "transcript_coverage_drop": -0.016
+     },
+     "silver_admitted": 157,
+     "silver_from_incident": 0,
+     "silver_wrong": 25,
+     "teacher_share": 0.2675,
+     "wrong_labels": 57,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.92,
+     "day": 10,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9639,
+     "gate": "pass",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 7,
+     "misfiled_new": 3,
+     "missed_mfk": 3,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {
+      "audience_psi": 0.0007,
+      "canary_audience_drop_all": -0.0451,
+      "canary_audience_drop_de": -0.0693,
+      "canary_audience_drop_en": -0.1127,
+      "canary_audience_drop_fr": 0.0345,
+      "canary_f1_drop_all": -0.0263,
+      "canary_f1_drop_de": -0.0102,
+      "canary_f1_drop_en": -0.1081,
+      "canary_f1_drop_fr": 0.0151,
+      "new_name_rise": 0.01,
+      "rejected_rate_rise": -0.0006,
+      "token_ratio": 1.028,
+      "transcript_coverage_drop": -0.0283
+     },
+     "silver_admitted": 144,
+     "silver_from_incident": 0,
+     "silver_wrong": 29,
+     "teacher_share": 0.2525,
+     "wrong_labels": 77,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.9375,
+     "day": 11,
+     "delayed": true,
+     "events": [],
+     "f1": 0.9648,
+     "gate": "quarantine",
+     "gate_reasons": [
+      "completeness: transcripts missing upstream"
+     ],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "captions_outage"
+     ],
+     "mature_as_kids": 0,
+     "mature_missed": 4,
+     "misfiled_new": 2,
+     "missed_mfk": 3,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {
+      "audience_psi": 0.0011,
+      "canary_audience_drop_all": 0.003,
+      "canary_audience_drop_de": 0.0292,
+      "canary_audience_drop_en": -0.0539,
+      "canary_f1_drop_all": -0.0455,
+      "canary_f1_drop_de": -0.0209,
+      "canary_f1_drop_en": -0.0901,
+      "new_name_rise": 0.0086,
+      "rejected_rate_rise": 0.0068,
+      "token_ratio": 0.4866,
+      "transcript_coverage_drop": 0.7007
+     },
+     "silver_admitted": 165,
+     "silver_from_incident": 0,
+     "silver_wrong": 28,
+     "teacher_share": 0.305,
+     "wrong_labels": 66,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.92,
+     "day": 12,
+     "delayed": true,
+     "events": [],
+     "f1": 0.9657,
+     "gate": "quarantine",
+     "gate_reasons": [
+      "completeness: transcripts missing upstream"
+     ],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "captions_outage"
+     ],
+     "mature_as_kids": 0,
+     "mature_missed": 8,
+     "misfiled_new": 3,
+     "missed_mfk": 3,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {
+      "audience_psi": 0.0016,
+      "canary_audience_drop_all": -0.0179,
+      "canary_audience_drop_en": -0.0676,
+      "canary_audience_drop_fr": 0.0296,
+      "canary_f1_drop_all": -0.0025,
+      "canary_f1_drop_en": -0.0358,
+      "canary_f1_drop_fr": -0.0537,
+      "new_name_rise": -0.0039,
+      "rejected_rate_rise": 0.0044,
+      "token_ratio": 0.4717,
+      "transcript_coverage_drop": 0.7157
+     },
+     "silver_admitted": 159,
+     "silver_from_incident": 0,
+     "silver_wrong": 31,
+     "teacher_share": 0.2775,
+     "wrong_labels": 74,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.9175,
+     "day": 13,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9693,
+     "gate": "pass",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 12,
+     "misfiled_new": 0,
+     "missed_mfk": 2,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {
+      "audience_psi": 0.0096,
+      "canary_audience_drop_all": -0.0179,
+      "canary_audience_drop_de": 0.0422,
+      "canary_audience_drop_en": -0.0939,
+      "canary_audience_drop_fr": -0.0178,
+      "canary_f1_drop_all": 0.0045,
+      "canary_f1_drop_de": 0.0162,
+      "canary_f1_drop_en": -0.0132,
+      "canary_f1_drop_fr": -0.0293,
+      "new_name_rise": 0.0261,
+      "rejected_rate_rise": 0.0032,
+      "token_ratio": 0.9774,
+      "transcript_coverage_drop": 0.0057
+     },
+     "silver_admitted": 144,
+     "silver_from_incident": 0,
+     "silver_wrong": 28,
+     "teacher_share": 0.2325,
+     "wrong_labels": 70,
+     "wrong_switch": 0
+    },
+    {
+     "audience_accuracy": 0.92,
+     "day": 14,
+     "delayed": false,
+     "events": [],
+     "f1": 0.972,
+     "gate": "pass",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 6,
+     "misfiled_new": 0,
+     "missed_mfk": 1,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {
+      "audience_psi": 0.0012,
+      "canary_audience_drop_all": -0.0208,
+      "canary_audience_drop_de": 0.1362,
+      "canary_audience_drop_en": -0.0897,
+      "canary_audience_drop_fr": -0.0779,
+      "canary_f1_drop_all": -0.0129,
+      "canary_f1_drop_de": -0.0232,
+      "canary_f1_drop_en": -0.0527,
+      "canary_f1_drop_fr": -0.013,
+      "new_name_rise": 0.0139,
+      "rejected_rate_rise": -0.0014,
+      "token_ratio": 0.9994,
+      "transcript_coverage_drop": -0.0125
+     },
+     "silver_admitted": 165,
+     "silver_from_incident": 0,
+     "silver_wrong": 24,
+     "teacher_share": 0.27,
+     "wrong_labels": 65,
+     "wrong_switch": 3
+    },
+    {
+     "audience_accuracy": 0.935,
+     "day": 15,
+     "delayed": false,
+     "events": [
+      "canary student-v2"
+     ],
+     "f1": 0.9575,
+     "gate": "pass",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 7,
+     "misfiled_new": 6,
+     "missed_mfk": 1,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {
+      "audience_psi": 0.0011,
+      "canary_audience_drop_all": -0.0179,
+      "canary_audience_drop_de": -0.0805,
+      "canary_audience_drop_en": -0.0833,
+      "canary_audience_drop_fr": 0.0697,
+      "canary_f1_drop_all": 0.0083,
+      "canary_f1_drop_de": 0.0334,
+      "canary_f1_drop_en": -0.0263,
+      "canary_f1_drop_fr": -0.0187,
+      "new_name_rise": 0.0125,
+      "rejected_rate_rise": 0.0013,
+      "token_ratio": 1.0132,
+      "transcript_coverage_drop": -0.005
+     },
+     "silver_admitted": 155,
+     "silver_from_incident": 0,
+     "silver_wrong": 35,
+     "teacher_share": 0.275,
+     "wrong_labels": 78,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.92,
+     "day": 16,
+     "delayed": false,
+     "events": [
+      "promoted student-v2"
+     ],
+     "f1": 0.9707,
+     "gate": "pass",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 5,
+     "misfiled_new": 0,
+     "missed_mfk": 2,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {
+      "audience_psi": 0.0004,
+      "canary_audience_drop_all": 0.0268,
+      "canary_audience_drop_en": -0.0048,
+      "canary_audience_drop_fr": 0.0359,
+      "canary_f1_drop_all": 0.001,
+      "canary_f1_drop_en": -0.0346,
+      "canary_f1_drop_fr": -0.0052,
+      "new_name_rise": -0.0064,
+      "rejected_rate_rise": 0.0059,
+      "token_ratio": 1.0051,
+      "transcript_coverage_drop": -0.015
+     },
+     "silver_admitted": 164,
+     "silver_from_incident": 0,
+     "silver_wrong": 35,
+     "teacher_share": 0.26,
+     "wrong_labels": 68,
+     "wrong_switch": 2
+    },
+    {
+     "audience_accuracy": 0.9475,
+     "day": 17,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9552,
+     "gate": "partial",
+     "gate_reasons": [
+      "new_names: a wave of names that are not in the graph"
+     ],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "new_releases"
+     ],
+     "mature_as_kids": 1,
+     "mature_missed": 5,
+     "misfiled_new": 11,
+     "missed_mfk": 1,
+     "proposed_names": [
+      "Python Quest",
+      "Halo Hearts",
+      "Mars Kitchen",
+      "Saturn Run",
+      "Doom Legends"
+     ],
+     "serving": "student-v2",
+     "signals": {
+      "audience_psi": 0.0037,
+      "canary_audience_drop_all": -0.0268,
+      "canary_audience_drop_en": -0.0118,
+      "canary_audience_drop_fr": -0.0746,
+      "canary_f1_drop_all": 0.0428,
+      "canary_f1_drop_en": 0.0223,
+      "canary_f1_drop_fr": -0.0075,
+      "new_name_rise": 0.1214,
+      "rejected_rate_rise": 0.0059,
+      "token_ratio": 1.051,
+      "transcript_coverage_drop": 0.0007
+     },
+     "silver_admitted": 171,
+     "silver_from_incident": 171,
+     "silver_wrong": 33,
+     "teacher_share": 0.3025,
+     "wrong_labels": 76,
+     "wrong_switch": 0
+    },
+    {
+     "audience_accuracy": 0.94,
+     "day": 18,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9483,
+     "gate": "partial",
+     "gate_reasons": [
+      "new_names: a wave of names that are not in the graph"
+     ],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "new_releases"
+     ],
+     "mature_as_kids": 0,
+     "mature_missed": 3,
+     "misfiled_new": 13,
+     "missed_mfk": 5,
+     "proposed_names": [
+      "Mars Kitchen",
+      "Python Quest",
+      "Doom Legends",
+      "Halo Hearts",
+      "Saturn Run"
+     ],
+     "serving": "student-v2",
+     "signals": {
+      "audience_psi": 0.002,
+      "canary_audience_drop_all": 0.0149,
+      "canary_audience_drop_en": -0.0087,
+      "canary_audience_drop_fr": 0.0254,
+      "canary_f1_drop_all": 0.0296,
+      "canary_f1_drop_en": 0.0069,
+      "canary_f1_drop_fr": 0.0227,
+      "new_name_rise": 0.0839,
+      "rejected_rate_rise": 0.0062,
+      "token_ratio": 1.0311,
+      "transcript_coverage_drop": -0.0093
+     },
+     "silver_admitted": 162,
+     "silver_from_incident": 162,
+     "silver_wrong": 44,
+     "teacher_share": 0.305,
+     "wrong_labels": 86,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.9125,
+     "day": 19,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9502,
+     "gate": "partial",
+     "gate_reasons": [
+      "new_names: a wave of names that are not in the graph"
+     ],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "new_releases"
+     ],
+     "mature_as_kids": 0,
+     "mature_missed": 10,
+     "misfiled_new": 6,
+     "missed_mfk": 2,
+     "proposed_names": [
+      "Python Quest",
+      "Mars Kitchen",
+      "Halo Hearts"
+     ],
+     "serving": "student-v2",
+     "signals": {
+      "audience_psi": 0.0001,
+      "canary_audience_drop_all": -0.006,
+      "canary_audience_drop_de": -0.0019,
+      "canary_audience_drop_fr": -0.0746,
+      "canary_f1_drop_all": 0.002,
+      "canary_f1_drop_de": -0.0016,
+      "canary_f1_drop_fr": -0.0398,
+      "new_name_rise": 0.0614,
+      "rejected_rate_rise": 0.0119,
+      "token_ratio": 1.0379,
+      "transcript_coverage_drop": -0.0018
+     },
+     "silver_admitted": 146,
+     "silver_from_incident": 146,
+     "silver_wrong": 33,
+     "teacher_share": 0.2775,
+     "wrong_labels": 97,
+     "wrong_switch": 0
+    },
+    {
+     "audience_accuracy": 0.9575,
+     "day": 20,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9746,
+     "gate": "pass",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 4,
+     "misfiled_new": 3,
+     "missed_mfk": 0,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {
+      "audience_psi": 0.0096,
+      "canary_audience_drop_all": 0.0982,
+      "canary_audience_drop_de": 0.0315,
+      "canary_audience_drop_fr": 0.0254,
+      "canary_f1_drop_all": 0.0209,
+      "canary_f1_drop_de": 0.0407,
+      "canary_f1_drop_fr": 0.0013,
+      "new_name_rise": -0.0161,
+      "rejected_rate_rise": -0.0019,
+      "token_ratio": 0.993,
+      "transcript_coverage_drop": 0.0107
+     },
+     "silver_admitted": 134,
+     "silver_from_incident": 0,
+     "silver_wrong": 24,
+     "teacher_share": 0.235,
+     "wrong_labels": 48,
+     "wrong_switch": 0
+    },
+    {
+     "audience_accuracy": 0.9525,
+     "day": 21,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9818,
+     "gate": "pass",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 4,
+     "misfiled_new": 2,
+     "missed_mfk": 2,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {
+      "audience_psi": 0.0009,
+      "canary_audience_drop_all": 0.0208,
+      "canary_audience_drop_en": 0.2369,
+      "canary_audience_drop_fr": -0.0567,
+      "canary_f1_drop_all": 0.01,
+      "canary_f1_drop_en": 0.0498,
+      "canary_f1_drop_fr": -0.0136,
+      "new_name_rise": -0.0046,
+      "rejected_rate_rise": 0.001,
+      "token_ratio": 0.9865,
+      "transcript_coverage_drop": 0.0043
+     },
+     "silver_admitted": 140,
+     "silver_from_incident": 0,
+     "silver_wrong": 12,
+     "teacher_share": 0.2425,
+     "wrong_labels": 41,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.9125,
+     "day": 22,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9818,
+     "gate": "pass",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "prompt_edit"
+     ],
+     "mature_as_kids": 1,
+     "mature_missed": 11,
+     "misfiled_new": 1,
+     "missed_mfk": 4,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {
+      "audience_psi": 0.0013,
+      "canary_audience_drop_all": -0.0238,
+      "canary_audience_drop_de": -0.0667,
+      "canary_audience_drop_en": -0.106,
+      "canary_audience_drop_fr": 0.036,
+      "canary_f1_drop_all": 0.0009,
+      "canary_f1_drop_de": -0.0618,
+      "canary_f1_drop_en": -0.0604,
+      "canary_f1_drop_fr": 0.069,
+      "new_name_rise": -0.0125,
+      "rejected_rate_rise": 0.0047,
+      "token_ratio": 0.9858,
+      "transcript_coverage_drop": 0.0136
+     },
+     "silver_admitted": 152,
+     "silver_from_incident": 152,
+     "silver_wrong": 35,
+     "teacher_share": 0.2575,
+     "wrong_labels": 57,
+     "wrong_switch": 2
+    },
+    {
+     "audience_accuracy": 0.915,
+     "day": 23,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9681,
+     "gate": "pass",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "prompt_edit"
+     ],
+     "mature_as_kids": 1,
+     "mature_missed": 12,
+     "misfiled_new": 3,
+     "missed_mfk": 3,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {
+      "audience_psi": 0.004,
+      "canary_audience_drop_all": 0.0357,
+      "canary_audience_drop_en": -0.0007,
+      "canary_audience_drop_fr": 0.0733,
+      "canary_f1_drop_all": 0.0408,
+      "canary_f1_drop_en": -0.0259,
+      "canary_f1_drop_fr": 0.1116,
+      "new_name_rise": 0.0011,
+      "rejected_rate_rise": 0.0001,
+      "token_ratio": 1.0184,
+      "transcript_coverage_drop": -0.0057
+     },
+     "silver_admitted": 153,
+     "silver_from_incident": 153,
+     "silver_wrong": 42,
+     "teacher_share": 0.2775,
+     "wrong_labels": 74,
+     "wrong_switch": 2
+    },
+    {
+     "audience_accuracy": 0.9175,
+     "day": 24,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9785,
+     "gate": "pass",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "prompt_edit"
+     ],
+     "mature_as_kids": 0,
+     "mature_missed": 7,
+     "misfiled_new": 2,
+     "missed_mfk": 3,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {
+      "audience_psi": 0.003,
+      "canary_audience_drop_all": 0.0685,
+      "canary_audience_drop_de": -0.05,
+      "canary_audience_drop_en": 0.129,
+      "canary_audience_drop_fr": 0.1094,
+      "canary_f1_drop_all": -0.015,
+      "canary_f1_drop_de": -0.0385,
+      "canary_f1_drop_en": 0.0082,
+      "canary_f1_drop_fr": -0.0289,
+      "new_name_rise": 0.0104,
+      "rejected_rate_rise": -0.0011,
+      "token_ratio": 1.0051,
+      "transcript_coverage_drop": -0.0036
+     },
+     "silver_admitted": 145,
+     "silver_from_incident": 145,
+     "silver_wrong": 31,
+     "teacher_share": 0.24,
+     "wrong_labels": 59,
+     "wrong_switch": 3
+    },
+    {
+     "audience_accuracy": 0.935,
+     "day": 25,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9676,
+     "gate": "pass",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 2,
+     "mature_missed": 4,
+     "misfiled_new": 1,
+     "missed_mfk": 3,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {
+      "audience_psi": 0.0063,
+      "canary_audience_drop_all": -0.0298,
+      "canary_audience_drop_de": 0.0833,
+      "canary_audience_drop_en": -0.1567,
+      "canary_f1_drop_all": -0.0254,
+      "canary_f1_drop_de": -0.0332,
+      "canary_f1_drop_en": -0.0296,
+      "new_name_rise": -0.0071,
+      "rejected_rate_rise": -0.0031,
+      "token_ratio": 1.0053,
+      "transcript_coverage_drop": -0.0139
+     },
+     "silver_admitted": 149,
+     "silver_from_incident": 0,
+     "silver_wrong": 34,
+     "teacher_share": 0.255,
+     "wrong_labels": 65,
+     "wrong_switch": 2
+    },
+    {
+     "audience_accuracy": 0.935,
+     "day": 26,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9766,
+     "gate": "partial",
+     "gate_reasons": [
+      "new_names: a wave of names that are not in the graph"
+     ],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 1,
+     "mature_missed": 10,
+     "misfiled_new": 2,
+     "missed_mfk": 2,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {
+      "audience_psi": 0.0008,
+      "canary_audience_drop_all": -0.0327,
+      "canary_audience_drop_de": 0.0381,
+      "canary_audience_drop_en": -0.1567,
+      "canary_audience_drop_fr": -0.018,
+      "canary_f1_drop_all": -0.0129,
+      "canary_f1_drop_de": -0.0273,
+      "canary_f1_drop_en": -0.0543,
+      "canary_f1_drop_fr": 0.0109,
+      "new_name_rise": 0.0482,
+      "rejected_rate_rise": 0.0017,
+      "token_ratio": 1.0321,
+      "transcript_coverage_drop": -0.0121
+     },
+     "silver_admitted": 154,
+     "silver_from_incident": 0,
+     "silver_wrong": 23,
+     "teacher_share": 0.2875,
+     "wrong_labels": 55,
+     "wrong_switch": 0
+    },
+    {
+     "audience_accuracy": 0.915,
+     "day": 27,
+     "delayed": false,
+     "events": [
+      "blocked student-v3-joinbug",
+      "canary student-v3"
+     ],
+     "f1": 0.9771,
+     "gate": "pass",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 7,
+     "misfiled_new": 1,
+     "missed_mfk": 1,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {
+      "audience_psi": 0.0016,
+      "canary_audience_drop_all": -0.0536,
+      "canary_audience_drop_de": 0.0333,
+      "canary_audience_drop_en": -0.1567,
+      "canary_f1_drop_all": -0.0411,
+      "canary_f1_drop_de": -0.0476,
+      "canary_f1_drop_en": -0.0543,
+      "new_name_rise": -0.0143,
+      "rejected_rate_rise": 0.0045,
+      "token_ratio": 1.0235,
+      "transcript_coverage_drop": 0.0079
+     },
+     "silver_admitted": 147,
+     "silver_from_incident": 0,
+     "silver_wrong": 28,
+     "teacher_share": 0.255,
+     "wrong_labels": 63,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.91,
+     "day": 28,
+     "delayed": false,
+     "events": [
+      "rolled back student-v3"
+     ],
+     "f1": 0.9734,
+     "gate": "pass",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 6,
+     "misfiled_new": 1,
+     "missed_mfk": 6,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {
+      "audience_psi": 0.0072,
+      "canary_audience_drop_all": -0.0268,
+      "canary_audience_drop_en": -0.1178,
+      "canary_audience_drop_fr": -0.0191,
+      "canary_f1_drop_all": -0.0122,
+      "canary_f1_drop_en": -0.0038,
+      "canary_f1_drop_fr": -0.0593,
+      "new_name_rise": -0.0046,
+      "rejected_rate_rise": -0.0062,
+      "token_ratio": 1.0044,
+      "transcript_coverage_drop": -0.0296
+     },
+     "silver_admitted": 165,
+     "silver_from_incident": 0,
+     "silver_wrong": 27,
+     "teacher_share": 0.3275,
+     "wrong_labels": 67,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.9275,
+     "day": 29,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9811,
+     "gate": "pass",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 1,
+     "mature_missed": 8,
+     "misfiled_new": 0,
+     "missed_mfk": 0,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {
+      "audience_psi": 0.0005,
+      "canary_audience_drop_all": -0.0357,
+      "canary_audience_drop_de": 0.0405,
+      "canary_audience_drop_en": -0.0978,
+      "canary_audience_drop_fr": -0.0282,
+      "canary_f1_drop_all": 0.0121,
+      "canary_f1_drop_de": -0.0072,
+      "canary_f1_drop_en": 0.0312,
+      "canary_f1_drop_fr": -0.0525,
+      "new_name_rise": 0.0125,
+      "rejected_rate_rise": -0.0078,
+      "token_ratio": 0.9986,
+      "transcript_coverage_drop": 0.0232
+     },
+     "silver_admitted": 146,
+     "silver_from_incident": 0,
+     "silver_wrong": 21,
+     "teacher_share": 0.2575,
+     "wrong_labels": 53,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.9425,
+     "day": 30,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9708,
+     "gate": "pass",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 1,
+     "mature_missed": 5,
+     "misfiled_new": 3,
+     "missed_mfk": 3,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {
+      "audience_psi": 0.0063,
+      "canary_audience_drop_all": -0.0089,
+      "canary_audience_drop_de": 0.1262,
+      "canary_audience_drop_en": -0.055,
+      "canary_audience_drop_fr": -0.0938,
+      "canary_f1_drop_all": -0.0253,
+      "canary_f1_drop_de": -0.0209,
+      "canary_f1_drop_en": -0.0342,
+      "canary_f1_drop_fr": -0.0201,
+      "new_name_rise": 0.0086,
+      "rejected_rate_rise": 0.0005,
+      "token_ratio": 0.9812,
+      "transcript_coverage_drop": 0.0107
+     },
+     "silver_admitted": 149,
+     "silver_from_incident": 0,
+     "silver_wrong": 27,
+     "teacher_share": 0.275,
+     "wrong_labels": 57,
+     "wrong_switch": 1
+    }
+   ],
+   "design": "gated",
+   "registry": [
+    {
+     "history": [
+      {
+       "day": 0,
+       "status": "candidate",
+       "why": "registered"
+      },
+      {
+       "day": 0,
+       "status": "serving",
+       "why": "initial deployment"
+      },
+      {
+       "day": 16,
+       "status": "retired",
+       "why": "replaced by student-v2"
+      }
+     ],
+     "metrics": {},
+     "sha256": "cfcee22900ce8e09",
+     "status": "retired",
+     "trained_on": {
+      "examples": 5880,
+      "source": "dev teacher labels"
+     },
+     "version": "student-v1"
+    },
+    {
+     "history": [
+      {
+       "day": 15,
+       "status": "candidate",
+       "why": "registered"
+      },
+      {
+       "day": 15,
+       "status": "canary",
+       "why": "shadow disagreement 0.13"
+      },
+      {
+       "day": 16,
+       "status": "serving",
+       "why": "canary held: disagreement 0.13"
+      }
+     ],
+     "metrics": {
+      "golden_audience_accuracy": 0.9417,
+      "golden_f1": 0.9816,
+      "golden_kids_recall": 0.8773,
+      "release_checks": [
+       {
+        "check": "entity F1",
+        "detail": "0.982 vs 0.976",
+        "ok": true
+       },
+       {
+        "check": "made-for-kids recall",
+        "detail": "0.877 vs 0.809",
+        "ok": true
+       },
+       {
+        "check": "mature called made-for-kids",
+        "detail": "1667 vs 1667 per million",
+        "ok": true
+       },
+       {
+        "check": "audience accuracy (de)",
+        "detail": "0.938 vs 0.838",
+        "ok": true
+       },
+       {
+        "check": "audience accuracy (en)",
+        "detail": "0.936 vs 0.920",
+        "ok": true
+       },
+       {
+        "check": "audience accuracy (fr)",
+        "detail": "0.953 vs 0.916",
+        "ok": true
+       }
+      ]
+     },
+     "sha256": "d942b3ad43bb0184",
+     "status": "serving",
+     "trained_on": {
+      "examples": 8185,
+      "source": "silver set",
+      "through_day": 15
+     },
+     "version": "student-v2"
+    },
+    {
+     "history": [
+      {
+       "day": 27,
+       "status": "candidate",
+       "why": "registered"
+      },
+      {
+       "day": 27,
+       "status": "blocked",
+       "why": "release gate: made-for-kids recall, mature called made-for-kids, audience accuracy (de), audience accuracy (en), audience accuracy (fr)"
+      }
+     ],
+     "metrics": {
+      "golden_audience_accuracy": 0.8533,
+      "golden_f1": 0.9793,
+      "golden_kids_recall": 0.7864,
+      "release_checks": [
+       {
+        "check": "entity F1",
+        "detail": "0.979 vs 0.982",
+        "ok": true
+       },
+       {
+        "check": "made-for-kids recall",
+        "detail": "0.786 vs 0.877",
+        "ok": false
+       },
+       {
+        "check": "mature called made-for-kids",
+        "detail": "10000 vs 1667 per million",
+        "ok": false
+       },
+       {
+        "check": "audience accuracy (de)",
+        "detail": "0.825 vs 0.938",
+        "ok": false
+       },
+       {
+        "check": "audience accuracy (en)",
+        "detail": "0.844 vs 0.936",
+        "ok": false
+       },
+       {
+        "check": "audience accuracy (fr)",
+        "detail": "0.889 vs 0.953",
+        "ok": false
+       }
+      ]
+     },
+     "sha256": "8a90097c75b92925",
+     "status": "blocked",
+     "trained_on": {
+      "examples": 10002,
+      "source": "silver set",
+      "through_day": 27
+     },
+     "version": "student-v3-joinbug"
+    },
+    {
+     "history": [
+      {
+       "day": 27,
+       "status": "candidate",
+       "why": "registered"
+      },
+      {
+       "day": 27,
+       "status": "canary",
+       "why": "shadow disagreement 0.10"
+      },
+      {
+       "day": 28,
+       "status": "rolled_back",
+       "why": "canary disagreement 0.37 vs 0.10 in shadow"
+      }
+     ],
+     "metrics": {
+      "golden_audience_accuracy": 0.94,
+      "golden_f1": 0.9793,
+      "golden_kids_recall": 0.8955,
+      "release_checks": [
+       {
+        "check": "entity F1",
+        "detail": "0.979 vs 0.982",
+        "ok": true
+       },
+       {
+        "check": "made-for-kids recall",
+        "detail": "0.895 vs 0.877",
+        "ok": true
+       },
+       {
+        "check": "mature called made-for-kids",
+        "detail": "3333 vs 1667 per million",
+        "ok": true
+       },
+       {
+        "check": "audience accuracy (de)",
+        "detail": "0.938 vs 0.938",
+        "ok": true
+       },
+       {
+        "check": "audience accuracy (en)",
+        "detail": "0.932 vs 0.936",
+        "ok": true
+       },
+       {
+        "check": "audience accuracy (fr)",
+        "detail": "0.953 vs 0.953",
+        "ok": true
+       }
+      ]
+     },
+     "sha256": "9658364e2ba65dd0",
+     "status": "rolled_back",
+     "trained_on": {
+      "examples": 10002,
+      "source": "silver set",
+      "through_day": 27
+     },
+     "version": "student-v3"
+    }
+   ],
+   "summary": {
+    "after_retrain": {
+     "audience_accuracy": 0.9293333333333333,
+     "f1": 0.9704051545265917,
+     "hallucinated_per_million": 0.0,
+     "kids_precision": 0.9805157593123209,
+     "kids_recall": 0.8698525673614642,
+     "mature_as_kids_per_million": 1333.3333333333333,
+     "mature_missed_per_million": 16833.333333333332,
+     "misfiled_new_per_million": 8166.666666666667,
+     "n": 6000,
+     "precision": 0.9777728873239436,
+     "recall": 0.9631476262735746,
+     "teacher_share": 0.2703333333333333
+    },
+    "audience_accuracy": 0.9289166666666666,
+    "bad_model_days": 0,
+    "clean_day_wrong_labels_mean": 62.473684210526315,
+    "delayed_days": 5,
+    "exposed_per_million": 71250.0,
+    "f1": 0.9687534321801208,
+    "false_quarantines": 0,
+    "found_share": 0.9157894736842105,
+    "hallucinated_per_million": 0.0,
+    "incident_day_wrong_labels": 804,
+    "incident_days": 11,
+    "incident_days_caught": 8,
+    "kids_precision": 0.9810453762205629,
+    "kids_recall": 0.8678861788617886,
+    "last_days_audience_accuracy": 0.9266666666666666,
+    "last_days_f1": 0.9752709085857182,
+    "mature_as_kids_per_million": 750.0,
+    "mature_missed_per_million": 16000.0,
+    "misfiled_new_per_million": 6666.666666666667,
+    "missed_per_million": 6000.0,
+    "n": 12000,
+    "precision": 0.9785333925005547,
+    "recall": 0.9591670291431057,
+    "reviews_per_million": 3750.0,
+    "silver_from_incident": 929,
+    "silver_wrong_admitted": 873,
+    "silver_wrong_admitted_incident_days": 369,
+    "teacher_calls_per_million": 541750.0,
+    "teacher_share": 0.27,
+    "teacher_share_before": 0.2592857142857143,
+    "teacher_share_last_days": 0.2866666666666667,
+    "wrong_switch_per_million": 2833.3333333333335
+   }
+  },
+  "ungated": {
+   "days": [
+    {
+     "audience_accuracy": 0.9475,
+     "day": 1,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9702,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 4,
+     "misfiled_new": 0,
+     "missed_mfk": 1,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {},
+     "silver_admitted": 148,
+     "silver_from_incident": 0,
+     "silver_wrong": 21,
+     "teacher_share": 0.27,
+     "wrong_labels": 57,
+     "wrong_switch": 2
+    },
+    {
+     "audience_accuracy": 0.915,
+     "day": 2,
+     "delayed": false,
+     "events": [],
+     "f1": 0.962,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 8,
+     "misfiled_new": 4,
+     "missed_mfk": 3,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {},
+     "silver_admitted": 149,
+     "silver_from_incident": 0,
+     "silver_wrong": 33,
+     "teacher_share": 0.2775,
+     "wrong_labels": 81,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.9325,
+     "day": 3,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9694,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 2,
+     "misfiled_new": 1,
+     "missed_mfk": 1,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {},
+     "silver_admitted": 162,
+     "silver_from_incident": 0,
+     "silver_wrong": 33,
+     "teacher_share": 0.2675,
+     "wrong_labels": 63,
+     "wrong_switch": 2
+    },
+    {
+     "audience_accuracy": 0.935,
+     "day": 4,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9708,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 4,
+     "misfiled_new": 2,
+     "missed_mfk": 4,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {},
+     "silver_admitted": 145,
+     "silver_from_incident": 0,
+     "silver_wrong": 30,
+     "teacher_share": 0.26,
+     "wrong_labels": 61,
+     "wrong_switch": 0
+    },
+    {
+     "audience_accuracy": 0.925,
+     "day": 5,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9741,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 5,
+     "misfiled_new": 1,
+     "missed_mfk": 4,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {},
+     "silver_admitted": 150,
+     "silver_from_incident": 0,
+     "silver_wrong": 15,
+     "teacher_share": 0.2725,
+     "wrong_labels": 61,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.91,
+     "day": 6,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9416,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "teacher_rollout_fr"
+     ],
+     "mature_as_kids": 0,
+     "mature_missed": 6,
+     "misfiled_new": 2,
+     "missed_mfk": 5,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {},
+     "silver_admitted": 158,
+     "silver_from_incident": 158,
+     "silver_wrong": 60,
+     "teacher_share": 0.275,
+     "wrong_labels": 107,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.8975,
+     "day": 7,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9504,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "teacher_rollout_fr"
+     ],
+     "mature_as_kids": 0,
+     "mature_missed": 11,
+     "misfiled_new": 1,
+     "missed_mfk": 6,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {},
+     "silver_admitted": 146,
+     "silver_from_incident": 146,
+     "silver_wrong": 52,
+     "teacher_share": 0.245,
+     "wrong_labels": 99,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.885,
+     "day": 8,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9157,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "teacher_rollout_fr"
+     ],
+     "mature_as_kids": 0,
+     "mature_missed": 12,
+     "misfiled_new": 5,
+     "missed_mfk": 5,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {},
+     "silver_admitted": 158,
+     "silver_from_incident": 158,
+     "silver_wrong": 63,
+     "teacher_share": 0.2975,
+     "wrong_labels": 145,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.9525,
+     "day": 9,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9693,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 1,
+     "mature_missed": 2,
+     "misfiled_new": 3,
+     "missed_mfk": 1,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {},
+     "silver_admitted": 157,
+     "silver_from_incident": 0,
+     "silver_wrong": 25,
+     "teacher_share": 0.2675,
+     "wrong_labels": 57,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.92,
+     "day": 10,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9639,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 7,
+     "misfiled_new": 3,
+     "missed_mfk": 3,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {},
+     "silver_admitted": 144,
+     "silver_from_incident": 0,
+     "silver_wrong": 29,
+     "teacher_share": 0.2525,
+     "wrong_labels": 77,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.9325,
+     "day": 11,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9592,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "captions_outage"
+     ],
+     "mature_as_kids": 0,
+     "mature_missed": 4,
+     "misfiled_new": 3,
+     "missed_mfk": 3,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {},
+     "silver_admitted": 176,
+     "silver_from_incident": 176,
+     "silver_wrong": 32,
+     "teacher_share": 0.34,
+     "wrong_labels": 70,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.905,
+     "day": 12,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9567,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "captions_outage"
+     ],
+     "mature_as_kids": 0,
+     "mature_missed": 10,
+     "misfiled_new": 2,
+     "missed_mfk": 2,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {},
+     "silver_admitted": 175,
+     "silver_from_incident": 175,
+     "silver_wrong": 38,
+     "teacher_share": 0.31,
+     "wrong_labels": 85,
+     "wrong_switch": 2
+    },
+    {
+     "audience_accuracy": 0.9175,
+     "day": 13,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9693,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 12,
+     "misfiled_new": 0,
+     "missed_mfk": 2,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {},
+     "silver_admitted": 144,
+     "silver_from_incident": 0,
+     "silver_wrong": 28,
+     "teacher_share": 0.2325,
+     "wrong_labels": 70,
+     "wrong_switch": 0
+    },
+    {
+     "audience_accuracy": 0.92,
+     "day": 14,
+     "delayed": false,
+     "events": [],
+     "f1": 0.972,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 6,
+     "misfiled_new": 0,
+     "missed_mfk": 1,
+     "proposed_names": [],
+     "serving": "student-v1",
+     "signals": {},
+     "silver_admitted": 165,
+     "silver_from_incident": 0,
+     "silver_wrong": 24,
+     "teacher_share": 0.27,
+     "wrong_labels": 65,
+     "wrong_switch": 3
+    },
+    {
+     "audience_accuracy": 0.935,
+     "day": 15,
+     "delayed": false,
+     "events": [
+      "shipped student-v2"
+     ],
+     "f1": 0.9575,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 7,
+     "misfiled_new": 6,
+     "missed_mfk": 1,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {},
+     "silver_admitted": 155,
+     "silver_from_incident": 0,
+     "silver_wrong": 35,
+     "teacher_share": 0.275,
+     "wrong_labels": 78,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.9125,
+     "day": 16,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9749,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 6,
+     "misfiled_new": 0,
+     "missed_mfk": 1,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {},
+     "silver_admitted": 155,
+     "silver_from_incident": 0,
+     "silver_wrong": 35,
+     "teacher_share": 0.24,
+     "wrong_labels": 66,
+     "wrong_switch": 2
+    },
+    {
+     "audience_accuracy": 0.9325,
+     "day": 17,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9584,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "new_releases"
+     ],
+     "mature_as_kids": 0,
+     "mature_missed": 6,
+     "misfiled_new": 12,
+     "missed_mfk": 3,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {},
+     "silver_admitted": 167,
+     "silver_from_incident": 167,
+     "silver_wrong": 34,
+     "teacher_share": 0.29,
+     "wrong_labels": 78,
+     "wrong_switch": 0
+    },
+    {
+     "audience_accuracy": 0.9175,
+     "day": 18,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9479,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "new_releases"
+     ],
+     "mature_as_kids": 0,
+     "mature_missed": 2,
+     "misfiled_new": 19,
+     "missed_mfk": 9,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {},
+     "silver_admitted": 152,
+     "silver_from_incident": 152,
+     "silver_wrong": 42,
+     "teacher_share": 0.27,
+     "wrong_labels": 96,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.8925,
+     "day": 19,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9522,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "new_releases"
+     ],
+     "mature_as_kids": 0,
+     "mature_missed": 9,
+     "misfiled_new": 10,
+     "missed_mfk": 4,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {},
+     "silver_admitted": 148,
+     "silver_from_incident": 148,
+     "silver_wrong": 33,
+     "teacher_share": 0.28,
+     "wrong_labels": 103,
+     "wrong_switch": 0
+    },
+    {
+     "audience_accuracy": 0.9525,
+     "day": 20,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9721,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 4,
+     "misfiled_new": 2,
+     "missed_mfk": 1,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {},
+     "silver_admitted": 130,
+     "silver_from_incident": 0,
+     "silver_wrong": 24,
+     "teacher_share": 0.23,
+     "wrong_labels": 53,
+     "wrong_switch": 0
+    },
+    {
+     "audience_accuracy": 0.94,
+     "day": 21,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9793,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 3,
+     "misfiled_new": 2,
+     "missed_mfk": 3,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {},
+     "silver_admitted": 141,
+     "silver_from_incident": 0,
+     "silver_wrong": 13,
+     "teacher_share": 0.2375,
+     "wrong_labels": 49,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.9125,
+     "day": 22,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9794,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "prompt_edit"
+     ],
+     "mature_as_kids": 1,
+     "mature_missed": 12,
+     "misfiled_new": 2,
+     "missed_mfk": 4,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {},
+     "silver_admitted": 145,
+     "silver_from_incident": 145,
+     "silver_wrong": 34,
+     "teacher_share": 0.2375,
+     "wrong_labels": 60,
+     "wrong_switch": 3
+    },
+    {
+     "audience_accuracy": 0.9025,
+     "day": 23,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9681,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "prompt_edit"
+     ],
+     "mature_as_kids": 1,
+     "mature_missed": 12,
+     "misfiled_new": 3,
+     "missed_mfk": 6,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {},
+     "silver_admitted": 139,
+     "silver_from_incident": 139,
+     "silver_wrong": 38,
+     "teacher_share": 0.2275,
+     "wrong_labels": 79,
+     "wrong_switch": 2
+    },
+    {
+     "audience_accuracy": 0.9125,
+     "day": 24,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9793,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [
+      "prompt_edit"
+     ],
+     "mature_as_kids": 0,
+     "mature_missed": 7,
+     "misfiled_new": 2,
+     "missed_mfk": 2,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {},
+     "silver_admitted": 141,
+     "silver_from_incident": 141,
+     "silver_wrong": 31,
+     "teacher_share": 0.2275,
+     "wrong_labels": 60,
+     "wrong_switch": 2
+    },
+    {
+     "audience_accuracy": 0.9225,
+     "day": 25,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9684,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 2,
+     "mature_missed": 5,
+     "misfiled_new": 1,
+     "missed_mfk": 4,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {},
+     "silver_admitted": 139,
+     "silver_from_incident": 0,
+     "silver_wrong": 35,
+     "teacher_share": 0.23,
+     "wrong_labels": 69,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.92,
+     "day": 26,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9807,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 1,
+     "mature_missed": 10,
+     "misfiled_new": 2,
+     "missed_mfk": 2,
+     "proposed_names": [],
+     "serving": "student-v2",
+     "signals": {},
+     "silver_admitted": 145,
+     "silver_from_incident": 0,
+     "silver_wrong": 20,
+     "teacher_share": 0.2625,
+     "wrong_labels": 56,
+     "wrong_switch": 1
+    },
+    {
+     "audience_accuracy": 0.9,
+     "day": 27,
+     "delayed": false,
+     "events": [
+      "shipped student-v3-joinbug",
+      "shipped student-v3"
+     ],
+     "f1": 0.9803,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 0,
+     "mature_missed": 8,
+     "misfiled_new": 1,
+     "missed_mfk": 5,
+     "proposed_names": [],
+     "serving": "student-v3",
+     "signals": {},
+     "silver_admitted": 146,
+     "silver_from_incident": 0,
+     "silver_wrong": 27,
+     "teacher_share": 0.24,
+     "wrong_labels": 65,
+     "wrong_switch": 2
+    },
+    {
+     "audience_accuracy": 0.92,
+     "day": 28,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9559,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 1,
+     "mature_missed": 7,
+     "misfiled_new": 2,
+     "missed_mfk": 5,
+     "proposed_names": [],
+     "serving": "student-v3",
+     "signals": {},
+     "silver_admitted": 298,
+     "silver_from_incident": 0,
+     "silver_wrong": 48,
+     "teacher_share": 0.7125,
+     "wrong_labels": 83,
+     "wrong_switch": 2
+    },
+    {
+     "audience_accuracy": 0.93,
+     "day": 29,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9569,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 1,
+     "mature_missed": 7,
+     "misfiled_new": 0,
+     "missed_mfk": 1,
+     "proposed_names": [],
+     "serving": "student-v3",
+     "signals": {},
+     "silver_admitted": 321,
+     "silver_from_incident": 0,
+     "silver_wrong": 46,
+     "teacher_share": 0.78,
+     "wrong_labels": 82,
+     "wrong_switch": 2
+    },
+    {
+     "audience_accuracy": 0.9275,
+     "day": 30,
+     "delayed": false,
+     "events": [],
+     "f1": 0.9579,
+     "gate": "none",
+     "gate_reasons": [],
+     "hallucinated": 0,
+     "held_entities": [],
+     "incidents": [],
+     "mature_as_kids": 1,
+     "mature_missed": 7,
+     "misfiled_new": 5,
+     "missed_mfk": 3,
+     "proposed_names": [],
+     "serving": "student-v3",
+     "signals": {},
+     "silver_admitted": 316,
+     "silver_from_incident": 0,
+     "silver_wrong": 45,
+     "teacher_share": 0.7475,
+     "wrong_labels": 78,
+     "wrong_switch": 4
+    }
+   ],
+   "design": "ungated",
+   "registry": [
+    {
+     "history": [
+      {
+       "day": 0,
+       "status": "candidate",
+       "why": "registered"
+      },
+      {
+       "day": 0,
+       "status": "serving",
+       "why": "initial deployment"
+      },
+      {
+       "day": 15,
+       "status": "retired",
+       "why": "replaced by student-v2"
+      }
+     ],
+     "metrics": {},
+     "sha256": "cfcee22900ce8e09",
+     "status": "retired",
+     "trained_on": {
+      "examples": 5880,
+      "source": "dev teacher labels"
+     },
+     "version": "student-v1"
+    },
+    {
+     "history": [
+      {
+       "day": 15,
+       "status": "candidate",
+       "why": "registered"
+      },
+      {
+       "day": 15,
+       "status": "serving",
+       "why": "shipped on training completion (no release checks)"
+      },
+      {
+       "day": 27,
+       "status": "retired",
+       "why": "replaced by student-v3-joinbug"
+      }
+     ],
+     "metrics": {
+      "golden_audience_accuracy": 0.92,
+      "golden_f1": 0.9771,
+      "golden_kids_recall": 0.8227
+     },
+     "sha256": "16150ec6b90cd990",
+     "status": "retired",
+     "trained_on": {
+      "examples": 8212,
+      "source": "silver set",
+      "through_day": 15
+     },
+     "version": "student-v2"
+    },
+    {
+     "history": [
+      {
+       "day": 27,
+       "status": "candidate",
+       "why": "registered"
+      },
+      {
+       "day": 27,
+       "status": "serving",
+       "why": "shipped on training completion (no release checks)"
+      },
+      {
+       "day": 27,
+       "status": "retired",
+       "why": "replaced by student-v3"
+      }
+     ],
+     "metrics": {
+      "golden_audience_accuracy": 0.8533,
+      "golden_f1": 0.9787,
+      "golden_kids_recall": 0.7909
+     },
+     "sha256": "6410aae96766cc3b",
+     "status": "retired",
+     "trained_on": {
+      "examples": 9960,
+      "source": "silver set",
+      "through_day": 27
+     },
+     "version": "student-v3-joinbug"
+    },
+    {
+     "history": [
+      {
+       "day": 27,
+       "status": "candidate",
+       "why": "registered"
+      },
+      {
+       "day": 27,
+       "status": "serving",
+       "why": "shipped on training completion (no release checks)"
+      }
+     ],
+     "metrics": {
+      "golden_audience_accuracy": 0.9233,
+      "golden_f1": 0.9787,
+      "golden_kids_recall": 0.8545
+     },
+     "sha256": "0f4d08d5aeb3a407",
+     "status": "serving",
+     "trained_on": {
+      "examples": 9960,
+      "source": "silver set",
+      "through_day": 27
+     },
+     "version": "student-v3"
+    }
+   ],
+   "summary": {
+    "after_retrain": {
+     "audience_accuracy": 0.9196666666666666,
+     "f1": 0.9675129675129674,
+     "hallucinated_per_million": 0.0,
+     "kids_precision": 0.9739432541980313,
+     "kids_recall": 0.8551093035078801,
+     "mature_as_kids_per_million": 1333.3333333333333,
+     "mature_missed_per_million": 17500.0,
+     "misfiled_new_per_million": 10500.0,
+     "n": 6000,
+     "precision": 0.9748047089888877,
+     "recall": 0.960329503576848,
+     "teacher_share": 0.3475
+    },
+    "audience_accuracy": 0.9208333333333333,
+    "bad_model_days": 4,
+    "clean_day_wrong_labels_mean": 66.89473684210526,
+    "delayed_days": 0,
+    "exposed_per_million": 71166.66666666667,
+    "f1": 0.9639287988262325,
+    "false_quarantines": 0,
+    "found_share": 0.8887587822014051,
+    "hallucinated_per_million": 0.0,
+    "incident_day_wrong_labels": 982,
+    "incident_days": 11,
+    "incident_days_caught": 0,
+    "kids_precision": 0.9759559675550405,
+    "kids_recall": 0.8559451219512195,
+    "last_days_audience_accuracy": 0.9258333333333333,
+    "last_days_f1": 0.9569110240626748,
+    "mature_as_kids_per_million": 750.0,
+    "mature_missed_per_million": 17083.333333333332,
+    "misfiled_new_per_million": 8000.0,
+    "missed_per_million": 7916.666666666667,
+    "n": 12000,
+    "precision": 0.9748586147040708,
+    "recall": 0.9532413491020587,
+    "reviews_per_million": 3416.6666666666665,
+    "silver_from_incident": 1705,
+    "silver_wrong_admitted": 1023,
+    "silver_wrong_admitted_incident_days": 457,
+    "teacher_calls_per_million": 582583.3333333334,
+    "teacher_share": 0.31083333333333335,
+    "teacher_share_before": 0.23750000000000002,
+    "teacher_share_last_days": 0.7466666666666667,
+    "wrong_switch_per_million": 3416.6666666666665
+   }
+  }
+ },
+ "student_v1_sha256": "cfcee22900ce8e09",
+ "world": {
+  "channels": 300,
+  "eval_videos": 6600,
+  "golden": 600,
+  "langs": {
+   "de": 0.2633333333333333,
+   "en": 0.41333333333333333,
+   "fr": 0.3233333333333333
+  },
+  "stream_videos": 12000
+ }
+}

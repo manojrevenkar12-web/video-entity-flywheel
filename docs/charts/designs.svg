@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 368" width="860" height="368" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Dev channels: what each design finds">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 368" width="860" height="368" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Held-out channels: what each design finds">
 <rect width="860" height="368" fill="#fff"/>
-<text x="20" y="30" font-size="17" font-weight="600" fill="#1d2433">Dev channels: what each design finds</text>
+<text x="20" y="30" font-size="17" font-weight="600" fill="#1d2433">Held-out channels: what each design finds</text>
 <rect x="20" y="44" width="13" height="10" rx="2" fill="#2f5aa8"/><text x="39" y="53" font-size="12" fill="#5b6475">Unmarked made-for-kids videos found</text>
 <rect x="290" y="44" width="13" height="10" rx="2" fill="#c46a1c"/><text x="309" y="53" font-size="12" fill="#5b6475">Entity F1</text>
 <line x1="290" y1="68" x2="290" y2="346" stroke="#e3e6ec"/>
@@ -14,33 +14,33 @@
 <line x1="800" y1="68" x2="800" y2="346" stroke="#e3e6ec"/>
 <text x="800" y="360" font-size="11" fill="#5b6475" text-anchor="middle">100%</text>
 <text x="280" y="93" font-size="12.5" fill="#1d2433" text-anchor="end">Keyword rules + alias lookup</text>
-<rect x="290" y="77" width="272.3" height="14" rx="2" fill="#2f5aa8"><title>Keyword rules + alias lookup: found_share 53.4%</title></rect>
-<text x="567.3" y="88" font-size="11" fill="#5b6475">53.4%</text>
-<rect x="290" y="94" width="408.9" height="14" rx="2" fill="#c46a1c"><title>Keyword rules + alias lookup: f1 80.2%</title></rect>
-<text x="703.9" y="105" font-size="11" fill="#5b6475">80.2%</text>
+<rect x="290" y="77" width="245.1" height="14" rx="2" fill="#2f5aa8"><title>Keyword rules + alias lookup: found_share 48.1%</title></rect>
+<text x="540.1" y="88" font-size="11" fill="#5b6475">48.1%</text>
+<rect x="290" y="94" width="410.6" height="14" rx="2" fill="#c46a1c"><title>Keyword rules + alias lookup: f1 80.5%</title></rect>
+<text x="705.6" y="105" font-size="11" fill="#5b6475">80.5%</text>
 <text x="280" y="137" font-size="12.5" fill="#1d2433" text-anchor="end">LLM on every video, answer as given</text>
-<rect x="290" y="121" width="498.5" height="14" rx="2" fill="#2f5aa8"><title>LLM on every video, answer as given: found_share 97.7%</title></rect>
-<text x="793.5" y="132" font-size="11" fill="#5b6475">97.7%</text>
-<rect x="290" y="138" width="487.1" height="14" rx="2" fill="#c46a1c"><title>LLM on every video, answer as given: f1 95.5%</title></rect>
-<text x="782.1" y="149" font-size="11" fill="#5b6475">95.5%</text>
+<rect x="290" y="121" width="469.3" height="14" rx="2" fill="#2f5aa8"><title>LLM on every video, answer as given: found_share 92.0%</title></rect>
+<text x="764.3" y="132" font-size="11" fill="#5b6475">92.0%</text>
+<rect x="290" y="138" width="483.5" height="14" rx="2" fill="#c46a1c"><title>LLM on every video, answer as given: f1 94.8%</title></rect>
+<text x="778.5" y="149" font-size="11" fill="#5b6475">94.8%</text>
 <text x="280" y="181" font-size="12.5" fill="#1d2433" text-anchor="end">LLM on every video, grounded</text>
-<rect x="290" y="165" width="498.5" height="14" rx="2" fill="#2f5aa8"><title>LLM on every video, grounded: found_share 97.7%</title></rect>
-<text x="793.5" y="176" font-size="11" fill="#5b6475">97.7%</text>
-<rect x="290" y="182" width="490.9" height="14" rx="2" fill="#c46a1c"><title>LLM on every video, grounded: f1 96.2%</title></rect>
-<text x="785.9" y="193" font-size="11" fill="#5b6475">96.2%</text>
+<rect x="290" y="165" width="469.3" height="14" rx="2" fill="#2f5aa8"><title>LLM on every video, grounded: found_share 92.0%</title></rect>
+<text x="764.3" y="176" font-size="11" fill="#5b6475">92.0%</text>
+<rect x="290" y="182" width="487.9" height="14" rx="2" fill="#c46a1c"><title>LLM on every video, grounded: f1 95.7%</title></rect>
+<text x="782.9" y="193" font-size="11" fill="#5b6475">95.7%</text>
 <text x="280" y="225" font-size="12.5" fill="#1d2433" text-anchor="end">Distilled student alone</text>
-<rect x="290" y="209" width="222.4" height="14" rx="2" fill="#2f5aa8"><title>Distilled student alone: found_share 43.6%</title></rect>
-<text x="517.4" y="220" font-size="11" fill="#5b6475">43.6%</text>
-<rect x="290" y="226" width="494.6" height="14" rx="2" fill="#c46a1c"><title>Distilled student alone: f1 97.0%</title></rect>
-<text x="789.6" y="237" font-size="11" fill="#5b6475">97.0%</text>
+<rect x="290" y="209" width="220.9" height="14" rx="2" fill="#2f5aa8"><title>Distilled student alone: found_share 43.3%</title></rect>
+<text x="515.9" y="220" font-size="11" fill="#5b6475">43.3%</text>
+<rect x="290" y="226" width="490.7" height="14" rx="2" fill="#c46a1c"><title>Distilled student alone: f1 96.2%</title></rect>
+<text x="785.7" y="237" font-size="11" fill="#5b6475">96.2%</text>
 <text x="280" y="269" font-size="12.5" fill="#1d2433" text-anchor="end">Student + LLM for risky videos</text>
-<rect x="290" y="253" width="479.3" height="14" rx="2" fill="#2f5aa8"><title>Student + LLM for risky videos: found_share 94.0%</title></rect>
-<text x="774.3" y="264" font-size="11" fill="#5b6475">94.0%</text>
-<rect x="290" y="270" width="498.2" height="14" rx="2" fill="#c46a1c"><title>Student + LLM for risky videos: f1 97.7%</title></rect>
-<text x="793.2" y="281" font-size="11" fill="#5b6475">97.7%</text>
+<rect x="290" y="253" width="446.2" height="14" rx="2" fill="#2f5aa8"><title>Student + LLM for risky videos: found_share 87.5%</title></rect>
+<text x="741.2" y="264" font-size="11" fill="#5b6475">87.5%</text>
+<rect x="290" y="270" width="494.6" height="14" rx="2" fill="#c46a1c"><title>Student + LLM for risky videos: f1 97.0%</title></rect>
+<text x="789.6" y="281" font-size="11" fill="#5b6475">97.0%</text>
 <text x="280" y="313" font-size="12.5" fill="#1d2433" text-anchor="end">Flywheel (cascade + reviewer queue)</text>
-<rect x="290" y="297" width="483.2" height="14" rx="2" fill="#2f5aa8"><title>Flywheel (cascade + reviewer queue): found_share 94.7%</title></rect>
-<text x="778.2" y="308" font-size="11" fill="#5b6475">94.7%</text>
-<rect x="290" y="314" width="498.2" height="14" rx="2" fill="#c46a1c"><title>Flywheel (cascade + reviewer queue): f1 97.7%</title></rect>
-<text x="793.2" y="325" font-size="11" fill="#5b6475">97.7%</text>
+<rect x="290" y="297" width="460.5" height="14" rx="2" fill="#2f5aa8"><title>Flywheel (cascade + reviewer queue): found_share 90.3%</title></rect>
+<text x="755.5" y="308" font-size="11" fill="#5b6475">90.3%</text>
+<rect x="290" y="314" width="494.6" height="14" rx="2" fill="#c46a1c"><title>Flywheel (cascade + reviewer queue): f1 97.0%</title></rect>
+<text x="789.6" y="325" font-size="11" fill="#5b6475">97.0%</text>
 </svg>

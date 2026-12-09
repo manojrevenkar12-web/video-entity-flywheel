@@ -5,19 +5,19 @@ Video understanding infrastructure for a platform at YouTube's scale, built arou
 
 Since the 2019 FTC/COPPA settlement a platform must treat a child-directed video as made for kids even when the creator did not say so, and it uses machine learning to find them. Both mistakes are expensive: a missed video means data collection and personalised ads on children, a wrong switch turns off a creator's comments and personalised ads. The usual answer is an LLM that labels a "silver set" and a small model distilled from it that runs on everything. This repository builds that, plus what it needs to stay right in production: entity grounding in a knowledge graph, a risk-based cascade, a reviewer queue with a budget, data-quality gates, model release checks, and the measurements behind each of them.
 
-**Headline, dev channels (held-out not run yet):**
+**Headline, held-out channels (run once, after the claims were committed):**
 
 | | |
 |---|---|
-| Child-directed videos left under "not made for kids" (52,778 per million) that the flywheel finds | **94.7%** (keyword rules 53.4%, LLM on every video 97.7%) |
-| Creator settings switched wrongly, per million videos | **2,778** (LLM on every video 19,048) |
-| Entity F1 against the knowledge graph | **97.7%** (alias lookup 80.2%) |
-| LLM spend per million videos | **€105** against €395 for the LLM on everything (73.5% less) |
-| Ids not in the graph published by the raw LLM, per million / by the flywheel | 1,984 / **0** |
-| Student throughput on one CPU core, candidate generation included | 4,662 videos per second |
+| Child-directed videos left under "not made for kids" (70,303 per million) that the flywheel finds | **90.3%** (keyword rules 48.1%, LLM on every video 92.0%) |
+| Creator settings switched wrongly, per million videos | **1,667** (LLM on every video 19,697) |
+| Entity F1 against the knowledge graph | **97.0%** (alias lookup 80.5%) |
+| LLM spend per million videos | **€107** against €394 for the LLM on everything (72.8% less) |
+| Ids not in the graph published by the raw LLM, per million / by the flywheel | 5,909 / **0** |
+| Student throughput on one CPU core, candidate generation included | 4,721 videos per second |
 | Apache Beam job vs plain Python, label for label | identical |
 
-23 of 23 claims hold on dev; held-out not run yet. Everything here runs on simulated data, and the LLM is simulated; see [Limits](#limits).
+22 of 23 pre-registered claims hold on the held-out channels. Everything here runs on simulated data, and the LLM is simulated; see [Limits](#limits).
 
 ![Designs](docs/charts/designs.svg)
 
@@ -47,42 +47,43 @@ Since the 2019 FTC/COPPA settlement a platform must treat a child-directed video
 
 ## Dashboard
 
-### Every design on the same 2,520 videos
+### Every design on the same 6,600 videos
 
 | Design | Unmarked kids videos found | Wrong switches / M | Entity F1 | Mature videos missed / M | Sent to LLM | LLM € / M | Reviews € / M |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Keyword rules + alias lookup | 53.4% | 0 | 80.2% | 27,778 | 0.0% | €0.00 | €0.00 |
-| LLM on every video, answer as given | 97.7% | 19,048 | 95.5% | 10,714 | 100.0% | €395 | €0.00 |
-| LLM on every video, grounded | 97.7% | 19,048 | 96.2% | 10,714 | 100.0% | €395 | €0.00 |
-| Distilled student alone | 43.6% | 0 | 97.0% | 17,857 | 0.0% | €0.00 | €0.00 |
-| Student + LLM for risky videos | 94.0% | 2,381 | 97.7% | 13,095 | 26.5% | €105 | €0.00 |
-| Flywheel (cascade + reviewer queue) | **94.7%** | 2,778 | 97.7% | 13,095 | 26.5% | €105 | €2,381 |
+| Keyword rules + alias lookup | 48.1% | 0 | 80.5% | 26,364 | 0.0% | €0.00 | €0.00 |
+| LLM on every video, answer as given | 92.0% | 19,697 | 94.8% | 8,333 | 100.0% | €394 | €0.00 |
+| LLM on every video, grounded | 92.0% | 19,697 | 95.7% | 8,333 | 100.0% | €394 | €0.00 |
+| Distilled student alone | 43.3% | 0 | 96.2% | 21,818 | 0.0% | €0.00 | €0.00 |
+| Student + LLM for risky videos | 87.5% | 1,667 | 97.0% | 14,848 | 27.2% | €107 | €0.00 |
+| Flywheel (cascade + reviewer queue) | **90.3%** | 1,667 | 97.0% | 14,848 | 27.2% | €107 | €2,364 |
 
-The reviewer queue is the biggest cost: €2,381 per million videos against €105 for the LLM. Its size is a policy setting (`configs/policy.yml`), and the table shows what it buys over the cascade alone.
+The reviewer queue is the biggest cost: €2,364 per million videos against €107 for the LLM. Its size is a policy setting (`configs/policy.yml`), and the table shows what it buys over the cascade alone.
 
 ### Where the flywheel is weakest (slice finder)
 
 | Slice | Videos | Entity error | Times the average |
 |---|---:|---:|---:|
-| lang=fr & vertical=tech | 80 | 16.0% | 6.3× |
-| vertical=tech & ambiguous=yes | 157 | 12.0% | 4.7× |
-| lang=fr & ambiguous=yes | 207 | 10.4% | 4.1× |
-| vertical=tech | 220 | 8.5% | 3.4× |
-| ambiguous=yes | 1086 | 5.2% | 2.1× |
-| ambiguous=yes & captions=yes | 1044 | 5.2% | 2.1× |
-| ambiguous=yes & new_release=no | 1068 | 5.2% | 2.1× |
-| vertical=science & ambiguous=yes | 139 | 7.2% | 2.8× |
+| lang=fr & vertical=tech | 264 | 17.1% | 4.6× |
+| lang=fr & ambiguous=yes | 815 | 12.6% | 3.4× |
+| vertical=tech & ambiguous=yes | 513 | 13.5% | 3.6× |
+| ambiguous=yes | 2735 | 7.4% | 2.0× |
+| ambiguous=yes & new_release=no | 2673 | 7.2% | 1.9× |
+| ambiguous=yes & captions=yes | 2463 | 7.1% | 1.9× |
+| lang=fr & vertical=film | 198 | 12.5% | 3.3× |
+| vertical=tech | 792 | 8.8% | 2.4× |
+| ambiguous=yes & new_release=yes | 62 | 16.3% | 4.4× |
 
 ### Serving cost of the student
 
 | Student build | Size on disk | Entity F1 | Audience accuracy | Same audience as float32 | ms / video |
 |---|---:|---:|---:|---:|---:|
-| float32 | 257 KB | 97.0% | 92.5% | — | 0.199 |
-| int8 | 87 KB | 97.0% | 92.5% | 99.5% | 0.222 |
-| pruned_10pct_int8 | 19 KB | 97.3% | 91.1% | 93.6% | 0.288 |
-| pruned_3pct | 9 KB | 97.3% | 88.7% | 89.5% | 0.223 |
+| float32 | 257 KB | 96.2% | 89.8% | — | 0.189 |
+| int8 | 87 KB | 96.2% | 89.7% | 99.2% | 0.187 |
+| pruned_10pct_int8 | 19 KB | 96.6% | 89.6% | 94.5% | 0.204 |
+| pruned_3pct | 9 KB | 96.7% | 88.4% | 90.4% | 0.252 |
 
-Hot path per video on one core: candidates 0.079 ms, linker 0.073 ms, audience 0.062 ms (4,662 videos per second).
+Hot path per video on one core: candidates 0.079 ms, linker 0.070 ms, audience 0.063 ms (4,721 videos per second).
 
 ### Thirty days in production (12,000 uploads, the same incidents for both runs)
 
@@ -90,21 +91,21 @@ Hot path per video on one core: candidates 0.079 ms, linker 0.073 ms, audience 0
 
 | Over thirty days | No gates | Gates + release checks |
 |---|---:|---:|
-| Incident days acted on | 0 of 11 | 9 of 11 |
+| Incident days acted on | 0 of 11 | 8 of 11 |
 | Clean days quarantined by mistake | 0 | 0 |
-| Teacher labels made under an incident that reached the training set | 1,536 | 718 |
+| Teacher labels made under an incident that reached the training set | 1,705 | 929 |
 | Days a known-bad student served | 4 | 0 |
-| Share of videos sent to the LLM, last 3 days | 70.2% | 24.3% |
-| Made-for-kids switches made wrongly, per million | 2,250 | 1,500 |
-| Mature videos not called mature, per million | 20,500 | 15,833 |
-| Days delayed (held, then re-run after the fix) | 0 | 6 |
+| Share of videos sent to the LLM, last 3 days | 74.7% | 28.7% |
+| Made-for-kids switches made wrongly, per million | 3,417 | 2,833 |
+| Mature videos not called mature, per million | 17,083 | 16,000 |
+| Days delayed (held, then re-run after the fix) | 0 | 5 |
 
 | Incident | Days | What the gates said |
 |---|---|---|
-| A new teacher model version is much worse in French | 6, 7, 8 | canary (acted on 2 of 3 days) |
+| A new teacher model version is much worse in French | 6, 7, 8 | canary (acted on 3 of 3 days) |
 | An upstream bug drops auto captions for most uploads | 11, 12 | completeness (acted on 2 of 2 days) |
 | New games and shows whose names contain known names flood uploads | 17, 18, 19 | new_names (acted on 3 of 3 days) |
-| A prompt edit makes the teacher call mature videos general | 22, 23, 24 | canary (acted on 2 of 3 days) |
+| A prompt edit makes the teacher call mature videos general | 22, 23, 24 | nothing (acted on 0 of 3 days) |
 
 The broken serving build in the run without release checks is the debugging story in this repository: its labels barely got worse, because the cascade sent almost everything it was unsure about to the LLM. The visible symptom was the bill.
 
@@ -113,41 +114,54 @@ The broken serving build in the run without release checks is the debugging stor
 | Model | Status | Why |
 |---|---|---|
 | student-v1 | retired | replaced by student-v2 |
-| student-v2 | serving | canary held: disagreement 0.07 |
+| student-v2 | serving | canary held: disagreement 0.13 |
 | student-v3-joinbug | blocked | release gate: made-for-kids recall, mature called made-for-kids, audience accuracy (de), audience accuracy (en), audience accuracy (fr) |
-| student-v3 | rolled back | canary disagreement 0.31 vs 0.06 in shadow |
+| student-v3 | rolled back | canary disagreement 0.37 vs 0.10 in shadow |
+
+### The review desk
+
+`dashboard/` (React, Motion) reads the same results: every design side by side, the thirty days with what each gate said, each model's release checks, and a per-video inspector with candidates, scores and the audit record.
+
+| Overview | Production |
+|---|---|
+| ![Overview](docs/charts/dashboard-overview.png) | ![Production](docs/charts/dashboard-production.png) |
 
 ### Pre-registered claims
 
-| Claim | Dev |
-|---|:---:|
-| The flywheel finds at least 80% of child-directed videos whose creator setting says "not made for kids" | holds |
-| It finds at least 25 points more of them than keyword rules (lower end of the paired 95% interval) | holds |
-| Routing risky videos to the LLM finds at least 25 points more of them than the distilled student alone (lower end) | holds |
-| It switches at most a quarter as many creators' settings wrongly as the LLM on every video | holds |
-| Its made-for-kids recall is at least 3 points above the student alone | holds |
-| Entity F1 is at least 10 points above alias lookup (lower end of the paired interval) | holds |
-| The distilled student's entity F1 is within 3 points of the grounded LLM teacher, or better | holds |
-| The raw LLM publishes ids that are not in the graph; after grounding the flywheel publishes none | holds |
-| The flywheel publishes no id that is not in the knowledge graph | holds |
-| The flywheel spends at most 45% of the LLM bill of labelling every video with the LLM | holds |
-| int8 quantisation makes the student at least 2.5 times smaller on disk | holds |
-| The int8 student gives the same audience as float32 on at least 99% of videos | holds |
-| The int8 student's entity F1 is within half a point of float32 | holds |
-| The student labels at least 1,000 videos per second on one CPU core, candidate generation included | holds |
-| Negative result: pruning to 3% of weights costs at least 1.5 points of audience accuracy | holds |
-| The Apache Beam job produces the same labels and actions as the plain-Python path, video for video | holds |
-| The gates act on at least 7 of the 11 incident days | holds |
-| At most 2 of the 19 clean days are quarantined | holds |
-| At most 70% as many teacher labels made under an incident reach the training set as without gates | holds |
-| No known-bad student (training-data bug, serving skew) serves a single day with release checks; without them one does | holds |
-| With release checks, bad models serve on zero days | holds |
-| Without release checks the broken student hides behind the cascade and at least doubles the share of videos sent to the LLM over the last three days | holds |
-| With release checks the LLM share over the last three days stays within 1.5 times the week before | holds |
+| Claim | Dev | Held-out |
+|---|:---:|:---:|
+| The flywheel finds at least 80% of child-directed videos whose creator setting says "not made for kids" | holds | **holds** |
+| It finds at least 25 points more of them than keyword rules (lower end of the paired 95% interval) | holds | **holds** |
+| Routing risky videos to the LLM finds at least 25 points more of them than the distilled student alone (lower end) | holds | **holds** |
+| It switches at most a quarter as many creators' settings wrongly as the LLM on every video | holds | **holds** |
+| Its made-for-kids recall is at least 3 points above the student alone | holds | **holds** |
+| Entity F1 is at least 10 points above alias lookup (lower end of the paired interval) | holds | **holds** |
+| The distilled student's entity F1 is within 3 points of the grounded LLM teacher, or better | holds | **holds** |
+| The raw LLM publishes ids that are not in the graph; after grounding the flywheel publishes none | holds | **holds** |
+| The flywheel publishes no id that is not in the knowledge graph | holds | **holds** |
+| The flywheel spends at most 45% of the LLM bill of labelling every video with the LLM | holds | **holds** |
+| int8 quantisation makes the student at least 2.5 times smaller on disk | holds | **holds** |
+| The int8 student gives the same audience as float32 on at least 99% of videos | holds | **holds** |
+| The int8 student's entity F1 is within half a point of float32 | holds | **holds** |
+| The student labels at least 1,000 videos per second on one CPU core, candidate generation included | holds | **holds** |
+| Negative result: pruning to 3% of weights costs at least 1.5 points of audience accuracy | holds | **fails** |
+| The Apache Beam job produces the same labels and actions as the plain-Python path, video for video | holds | **holds** |
+| The gates act on at least 7 of the 11 incident days | holds | **holds** |
+| At most 2 of the 19 clean days are quarantined | holds | **holds** |
+| At most 70% as many teacher labels made under an incident reach the training set as without gates | holds | **holds** |
+| No known-bad student (training-data bug, serving skew) serves a single day with release checks; without them one does | holds | **holds** |
+| With release checks, bad models serve on zero days | holds | **holds** |
+| Without release checks the broken student hides behind the cascade and at least doubles the share of videos sent to the LLM over the last three days | holds | **holds** |
+| With release checks the LLM share over the last three days stays within 1.5 times the week before | holds | **holds** |
 
 Held-out lock:
 
-_Not run yet._
+```
+claims_commit: b18c8a491c725edc81bddebe47e70ae095f6f42f
+results_sha256_16: fc49a02bba559af6
+```
+
+What failed, and the weakness the claims did not cover, are written up in [docs/HELDOUT_LOG.md](docs/HELDOUT_LOG.md).
 
 ## Run it
 

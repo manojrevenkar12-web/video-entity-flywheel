@@ -75,6 +75,14 @@ The broken serving build in the run without release checks is the debugging stor
 
 {{REGISTRY}}
 
+### The review desk
+
+`dashboard/` (React, Motion) reads the same results: every design side by side, the thirty days with what each gate said, each model's release checks, and a per-video inspector with candidates, scores and the audit record.
+
+| Overview | Production |
+|---|---|
+| ![Overview](docs/charts/dashboard-overview.png) | ![Production](docs/charts/dashboard-production.png) |
+
 ### Pre-registered claims
 
 {{CLAIMS}}
@@ -82,6 +90,8 @@ The broken serving build in the run without release checks is the debugging stor
 Held-out lock:
 
 {{LOCK}}
+
+What failed, and the weakness the claims did not cover, are written up in [docs/HELDOUT_LOG.md](docs/HELDOUT_LOG.md).
 
 ## Run it
 
