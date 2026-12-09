@@ -1,0 +1,14 @@
+.segmented { display: inline-flex; background: var(--band); border-radius: var(--radius); padding: 3px; gap: 2px; }
+.segmented button { border: 0; background: transparent; padding: 6px 12px; border-radius: 4px; cursor: pointer; color: var(--ink-2); }
+.segmented button.on { background: var(--panel); color: var(--ink); font-weight: 600; box-shadow: 0 0 0 1px var(--rule); }
+.segmented button:disabled { color: var(--ink-3); cursor: not-allowed; }
+.state { background: var(--panel); border: 1px solid var(--rule); border-radius: var(--radius); padding: var(--s5); max-width: 62ch; }
+.state-error { border-color: var(--bad); }
+.state-title { margin: 0 0 var(--s2); font-weight: 600; }
+.state-body { color: var(--ink-2); }
+.skeleton-row { height: 40px; margin-bottom: 6px; border-radius: var(--radius); background: linear-gradient(90deg, var(--band), var(--panel), var(--band)); background-size: 200% 100%; animation: shimmer 1.2s linear infinite; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+.aud { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: var(--step--1); font-weight: 600; color: #fff; }
+.aud-kids { background: var(--kids); } .aud-general { background: var(--general); } .aud-mature { background: var(--mature); }
+.verdict { font-weight: 700; font-size: var(--step--1); }
+.verdict.ok { color: var(--ok); } .verdict.bad { color: var(--bad); }

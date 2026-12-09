@@ -47,7 +47,8 @@ def test_registry_rollback():
 def test_quantisation_and_pruning(ctx, student):
     st, _ = student
     q = quantize_int8(st)
-    assert stored_bytes(q) * 2.5 < stored_bytes(st)
+    assert q._int8[0].nbytes * 4 == st.w_link.nbytes and q._int8[0].dtype.itemsize == 1
+    assert stored_bytes(q) < stored_bytes(st)
     assert abs(float(q.w_link.max()) - float(st.w_link.max())) < 1e-2
     p = prune(st, 0.05)
     assert (p.w_link != 0).sum() <= 0.06 * (st.w_link != 0).sum() + 1

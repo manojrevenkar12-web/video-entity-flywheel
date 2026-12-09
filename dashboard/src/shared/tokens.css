@@ -1,0 +1,38 @@
+/* Theme tokens for the review desk. Three audience colours carry meaning everywhere (kids, general, mature);
+   one action blue is for what a person can click. */
+:root {
+  --paper: #f4f6f8;
+  --panel: #ffffff;
+  --ink: #18202b;
+  --ink-2: #4a5464;
+  --ink-3: #727c8c;
+  --rule: #dde2e8;
+  --band: #eef1f4;
+  --action: #3355c4;
+
+  --kids: #2d7d6f;
+  --general: #5b6475;
+  --mature: #b4462b;
+  --incident: #f6e3dc;
+  --ok: #2d7d6f;
+  --bad: #b4462b;
+
+  --font-ui: "Figtree", system-ui, sans-serif;
+  --font-code: "JetBrains Mono", ui-monospace, monospace;
+
+  --step--1: 0.8125rem;
+  --step-0: 1rem;
+  --step-1: 1.25rem;
+  --step-2: 1.625rem;
+  --step-3: 2.25rem;
+
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 40px;
+  --radius: 6px;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-ui); font-size: 16px; line-height: 1.5; }
+code, pre, .mono { font-family: var(--font-code); font-size: 0.8125rem; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--action); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
